@@ -18,20 +18,13 @@ import { useLanguage } from "@/lib/language-context";
 // exactly like a full intake. The full multi-step intake lives at /intake for
 // people who want to give more detail.
 //
-// `defaultService` pre-selects the service dropdown (e.g. the divorce landing
-// page passes "Divorce & Family") so the form arrives already about the
+// `defaultService` pre-selects the service dropdown (e.g. the landlord landing
+// page passes "Landlord Eviction") so the form arrives already about the
 // visitor's need. It must match one of the SERVICES values below, or be omitted.
 
 const SERVICES: { value: string; en: string; es: string }[] = [
-  { value: "Divorce & Family", en: "Divorce & Family", es: "Divorcio y Familia" },
-  { value: "Living Trust / Estate", en: "Living Trust / Estate", es: "Fideicomiso / Patrimonio" },
-  { value: "Wills & Power of Attorney", en: "Wills & Power of Attorney", es: "Testamentos y Poder Notarial" },
-  { value: "Eviction (Unlawful Detainer)", en: "Eviction (Unlawful Detainer)", es: "Desalojo (Unlawful Detainer)" },
-  { value: "Probate", en: "Probate", es: "Sucesiones (Probate)" },
-  { value: "Name Change", en: "Name Change", es: "Cambio de Nombre" },
-  { value: "Small Claims", en: "Small Claims", es: "Reclamos Menores" },
-  { value: "Deeds / Property", en: "Deeds / Property", es: "Escrituras / Propiedad" },
-  { value: "Other", en: "Something else", es: "Otro" },
+  { value: "Landlord Eviction", en: "I'm a landlord — evicting a tenant", es: "Soy propietario — desalojando a un inquilino" },
+  { value: "Tenant Eviction", en: "I'm a tenant — I've been served", es: "Soy inquilino — me notificaron" },
 ];
 
 export function QuickConsultForm({

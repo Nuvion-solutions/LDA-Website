@@ -11,9 +11,9 @@ import { translations } from "@/lib/translations";
 import { getServerLocale } from "@/lib/server-locale";
 
 // One indexable page per county so we can rank for local searches like
-// "legal document assistant Marin County" — each carries county-specific
-// content (court, cities, featured services, FAQs), its own metadata, and
-// Service + Breadcrumb + FAQ structured data.
+// "eviction help Marin County" / "unlawful detainer Sonoma County" — each
+// carries county-specific content (court, cities, featured services, FAQs),
+// its own metadata, and Service + Breadcrumb + FAQ structured data.
 
 export function generateStaticParams() {
   return COUNTIES.map((c) => ({ county: c.slug }));
@@ -30,8 +30,8 @@ export async function generateMetadata({
   const county = getCounty(slug);
   if (!county) return {};
 
-  const title = `Legal Document Assistant in ${county.name} County, CA`;
-  const description = `Court & legal document preparation for ${county.name} County — divorce, eviction, living trusts, probate & more. Registered LDA #87. Serving ${county.seat} & ${county.name} County.`;
+  const title = `Eviction Help in ${county.name} County, CA`;
+  const description = `California eviction (unlawful detainer) paperwork for ${county.name} County landlords and tenants. Registered LDA #87. Serving ${county.seat}.`;
 
   return {
     title: { absolute: title },
@@ -71,8 +71,8 @@ export default async function CountyPage({
     ? `Condado de ${countyName}`
     : `${countyName} County`;
   const heading = es
-    ? `Asistente de Documentos Legales en el Condado de ${countyName}`
-    : `Legal Document Assistant in ${countyName} County`;
+    ? `Ayuda con Desalojo en el Condado de ${countyName}`
+    : `Eviction Help in ${countyName} County`;
 
   const featured = county.topServiceIds
     .map((id) => SERVICES.find((s) => s.id === id))

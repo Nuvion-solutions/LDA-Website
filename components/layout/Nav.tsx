@@ -32,8 +32,8 @@ export function Nav() {
 
   const links = [
     { href: "/", label: t("nav_home") },
-    { href: "/services", label: t("nav_services") },
-    { href: "/pricing", label: t("nav_pricing") },
+    { href: "/services/landlord-eviction", label: t("nav_landlords") },
+    { href: "/services/tenant-eviction", label: t("nav_tenants") },
     { href: "/about", label: t("nav_about") },
   ];
 

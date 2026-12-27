@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/sections/Hero";
+import { TrustBar } from "@/components/sections/TrustBar";
 import { ServicesPreview } from "@/components/sections/ServicesPreview";
 import { ProcessSteps } from "@/components/sections/ProcessSteps";
 import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
@@ -19,6 +20,7 @@ export default function Home() {
     <>
       <FAQSchema />
       <Hero />
+      <TrustBar />
       <ServicesPreview />
       <ProcessSteps />
       <WhyChooseUs />

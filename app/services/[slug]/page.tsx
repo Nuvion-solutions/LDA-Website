@@ -3,7 +3,7 @@ import { LocaleLink as Link } from "@/components/LocaleLink";
 import { notFound } from "next/navigation";
 import { ArrowRight, ArrowLeft, Check, Globe } from "lucide-react";
 import { SERVICES, localized } from "@/lib/services";
-import { STARTING_AT } from "@/lib/pricing";
+import { getGuide, localizedGuide } from "@/lib/guides";
 import {
   SERVICE_CHECKLISTS,
   checklistTitle,
@@ -21,41 +21,22 @@ import { translations } from "@/lib/translations";
 import { getServerLocale } from "@/lib/server-locale";
 
 // One indexable page per service so we can rank for long-tail local searches
-// like "Sonoma County divorce paperwork" — each carries its own title,
+// like "Sonoma County eviction paperwork" — each carries its own title,
 // description, canonical, and Service JSON-LD.
 
 // Map a service to its document checklist (checklist keys differ slightly from
 // service titles, so this bridges the two).
 const CHECKLIST_KEYS: Record<string, string> = {
-  divorce: "Divorce & Family Law Documents",
-  eviction: "Eviction (Unlawful Detainer) Paperwork",
-  "living-trust": "Living Trust Documents",
-  "power-of-attorney": "Power of Attorney",
-  dmv: "DMV Form Assistance",
-  "tax-organization": "Tax Document Organization (Clerical)",
-  wills: "Wills & Health Care Directives",
-  probate: "Probate Documents",
-  "name-change": "Legal Name Change",
-  "small-claims": "Small Claims Paperwork",
-  guardianship: "Guardianship Documents",
-  deeds: "Deeds & Property Transfers",
+  "eviction-landlord": "Landlord Eviction (Unlawful Detainer) Paperwork",
+  "eviction-tenant": "Tenant Eviction Response Paperwork",
 };
 
-// Pre-select the quick-consult form to the service the visitor landed on, so an
+// Pre-select the quick-consult form to the side the visitor landed on, so an
 // ad click arrives at a form already about their need. Keyed by service.id;
-// values must match the QuickConsultForm SERVICES options. Ids with no clean
-// match (dmv, tax-organization, guardianship) are omitted — the form still shows
-// with every option, just no preselection.
+// values must match the QuickConsultForm SERVICES options.
 const QUICK_FORM_SERVICE: Record<string, string> = {
-  divorce: "Divorce & Family",
-  eviction: "Eviction (Unlawful Detainer)",
-  "living-trust": "Living Trust / Estate",
-  "power-of-attorney": "Wills & Power of Attorney",
-  wills: "Wills & Power of Attorney",
-  probate: "Probate",
-  "name-change": "Name Change",
-  "small-claims": "Small Claims",
-  deeds: "Deeds / Property",
+  "eviction-landlord": "Landlord Eviction",
+  "eviction-tenant": "Tenant Eviction",
 };
 
 const SERVICE_AREA = [
@@ -70,21 +51,18 @@ const SERVICE_AREA = [
 ];
 
 // Topical clusters for the "Related services" section — internal links that
-// pass relevance between related pages (e.g. probate ↔ wills ↔ trusts) and
-// give visitors who landed on the wrong page a next step instead of a dead end.
+// cross-link the landlord and tenant eviction pages, so a visitor who landed on
+// the wrong side has a next step instead of a dead end.
 const RELATED_SERVICES: Record<string, string[]> = {
-  divorce: ["name-change", "deeds", "guardianship"],
-  eviction: ["small-claims", "deeds"],
-  "living-trust": ["wills", "deeds", "probate"],
-  "power-of-attorney": ["wills", "living-trust"],
-  dmv: ["power-of-attorney", "tax-organization"],
-  "tax-organization": ["dmv", "small-claims"],
-  wills: ["living-trust", "probate", "power-of-attorney"],
-  probate: ["wills", "living-trust", "deeds"],
-  "name-change": ["divorce", "wills"],
-  "small-claims": ["eviction", "deeds"],
-  guardianship: ["wills", "divorce", "power-of-attorney"],
-  deeds: ["living-trust", "probate", "divorce"],
+  "eviction-landlord": ["eviction-tenant"],
+  "eviction-tenant": ["eviction-landlord"],
+};
+
+// The in-depth guide that matches each service — a contextual internal link
+// from the money page to the content hub (and keyword relevance both ways).
+const GUIDE_FOR: Record<string, string> = {
+  "eviction-landlord": "california-eviction-process-for-landlords",
+  "eviction-tenant": "how-to-respond-to-an-eviction-california",
 };
 
 export function generateStaticParams() {
@@ -103,8 +81,8 @@ export async function generateMetadata({
   const service = SERVICES.find((s) => s.slug === slug);
   if (!service) return {};
 
-  const title = `${service.title} in Sonoma County, CA`;
-  const description = `${service.what} LDA #87 — Sonoma County & the greater North Bay.`;
+  const title = `${service.title} — California`;
+  const description = `${service.what} Registered LDA #87, California.`;
 
   return {
     title: { absolute: title },
@@ -166,6 +144,10 @@ export default async function ServiceDetailPage({
   const related = (RELATED_SERVICES[service.id] ?? [])
     .map((id) => SERVICES.find((s) => s.id === id))
     .filter((s): s is NonNullable<typeof s> => Boolean(s));
+
+  // The matching in-depth guide (links the money page to the content hub).
+  const guideSlug = GUIDE_FOR[service.id];
+  const guide = guideSlug ? getGuide(guideSlug) : undefined;
 
   // Breadcrumb trail (Home → Services → this page) for search result display.
   const breadcrumbLd = {
@@ -257,25 +239,18 @@ export default async function ServiceDetailPage({
                   <p className="mt-5 text-[var(--color-body-light)] text-base md:text-lg leading-relaxed">
                     {localized(service, "short", lang)}
                   </p>
-                  {STARTING_AT[service.id] != null && (
-                    <p className="mt-4 flex flex-wrap items-baseline gap-x-2 gap-y-1">
-                      <span className="text-sm text-[var(--color-muted-light)]">
-                        {lang === "es" ? "Desde" : "Starting at"}
-                      </span>
-                      <span className="font-serif text-2xl text-[var(--color-gold)]">
-                        ${STARTING_AT[service.id].toLocaleString("en-US")}
-                      </span>
-                      <span className="text-sm text-[var(--color-muted-light)]">
-                        · {lang === "es" ? "tarifa fija" : "flat fee"}
-                      </span>
-                      <Link
-                        href="/pricing"
-                        className="text-sm text-[var(--color-gold-light)] underline underline-offset-2 hover:text-[var(--color-gold)] transition-colors"
-                      >
-                        {lang === "es" ? "Ver todos los precios" : "See all pricing"}
-                      </Link>
-                    </p>
-                  )}
+                  <p className="mt-4 flex flex-wrap items-baseline gap-x-2 text-sm">
+                    <span className="font-serif text-xl text-[var(--color-gold)]">
+                      {lang === "es"
+                        ? "Cotización gratis y a tarifa fija"
+                        : "Free, flat-fee quote"}
+                    </span>
+                    <span className="text-[var(--color-muted-light)]">
+                      · {lang === "es"
+                        ? "precio exacto después de su consulta gratuita"
+                        : "your exact price after a free consultation"}
+                    </span>
+                  </p>
                 </div>
               </div>
               <p className="mt-6 flex items-start gap-2.5 text-sm md:text-base text-[var(--color-body-light)] max-w-2xl">
@@ -397,6 +372,59 @@ export default async function ServiceDetailPage({
             {dict.services_page_get_help} {title.split(" ")[0]}
             <ArrowRight className="h-4 w-4" aria-hidden />
           </Link>
+
+          {/* Helpful resources — contextual links to the matching guide and the
+              local (by-county) pages, so this money page passes relevance to
+              the content hub and the service-area pages (and vice-versa). */}
+          <div className="mt-14 pt-10 border-t border-[var(--color-border-light)]">
+            <h2 className="text-xs uppercase tracking-[0.18em] text-[var(--color-navy)] opacity-60 mb-5">
+              {lang === "es" ? "Recursos útiles" : "Helpful resources"}
+            </h2>
+            <div className="grid sm:grid-cols-2 gap-4">
+              {guide && (
+                <Link
+                  href={`/guides/${guide.slug}`}
+                  className="group flex items-start gap-3 border border-[var(--color-border-light)] rounded-sm p-4 hover:border-[var(--color-gold)] transition-colors"
+                >
+                  <ArrowRight
+                    className="h-5 w-5 mt-0.5 text-[var(--color-gold)] shrink-0"
+                    aria-hidden
+                    strokeWidth={1.5}
+                  />
+                  <span>
+                    <span className="block text-sm font-medium text-[var(--color-navy)] group-hover:text-[var(--color-gold)] transition-colors">
+                      {localizedGuide(guide, "title", lang)}
+                    </span>
+                    <span className="mt-1 block text-xs text-[var(--color-body-dark)] opacity-80 leading-snug">
+                      {lang === "es" ? "Lea la guía" : "Read the guide"}
+                    </span>
+                  </span>
+                </Link>
+              )}
+              <Link
+                href="/service-areas"
+                className="group flex items-start gap-3 border border-[var(--color-border-light)] rounded-sm p-4 hover:border-[var(--color-gold)] transition-colors"
+              >
+                <ArrowRight
+                  className="h-5 w-5 mt-0.5 text-[var(--color-gold)] shrink-0"
+                  aria-hidden
+                  strokeWidth={1.5}
+                />
+                <span>
+                  <span className="block text-sm font-medium text-[var(--color-navy)] group-hover:text-[var(--color-gold)] transition-colors">
+                    {lang === "es"
+                      ? "Ayuda con desalojo por condado"
+                      : "Eviction help by county"}
+                  </span>
+                  <span className="mt-1 block text-xs text-[var(--color-body-dark)] opacity-80 leading-snug">
+                    {lang === "es"
+                      ? "Sonoma, Marin, Napa y Solano"
+                      : "Sonoma, Marin, Napa & Solano"}
+                  </span>
+                </span>
+              </Link>
+            </div>
+          </div>
 
           {/* Related services — topical internal links */}
           {related.length > 0 && (

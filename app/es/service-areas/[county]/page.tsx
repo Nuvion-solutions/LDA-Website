@@ -16,8 +16,8 @@ export async function generateMetadata({
   const county = getCounty(slug);
   if (!county) return {};
 
-  const title = `Asistente de Documentos Legales en el Condado de ${county.nameEs}, CA`;
-  const description = `Preparación de documentos judiciales y legales para el Condado de ${county.nameEs} — divorcio, desalojo, fideicomisos, sucesión y más. LDA #87 registrado. Sirviendo ${county.seat} y el Condado de ${county.nameEs}.`;
+  const title = `Ayuda con Desalojo en el Condado de ${county.nameEs}, CA`;
+  const description = `Documentos de desalojo (unlawful detainer) para el Condado de ${county.nameEs} — para propietarios e inquilinos. LDA #87 registrado. Sirviendo ${county.seat}.`;
 
   return {
     title: { absolute: title },

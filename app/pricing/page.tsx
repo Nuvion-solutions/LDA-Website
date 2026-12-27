@@ -11,9 +11,9 @@ import { translations } from "@/lib/translations";
 import { getServerLocale } from "@/lib/server-locale";
 
 export const metadata: Metadata = {
-  title: "Pricing",
+  title: "Eviction Pricing",
   description:
-    "Flat-fee pricing for California legal document preparation — divorce, living trusts, probate, eviction & more. A fraction of attorney cost. Free consultation. LDA #87, Sonoma County.",
+    "Flat-fee California eviction (unlawful detainer) pricing — landlord notices & complaints, tenant responses & fee waivers. A fraction of attorney cost. LDA #87.",
   alternates: {
     canonical: "/pricing",
     languages: { en: "/pricing", es: "/es/pricing", "x-default": "/pricing" },
@@ -65,13 +65,13 @@ export default async function PricingPage() {
           </p>
           <h1 className="font-serif text-4xl md:text-6xl leading-tight max-w-4xl">
             {es
-              ? "Documentos legales a tarifa fija — una fracción del costo de un abogado"
-              : "Flat-fee legal documents — a fraction of attorney cost"}
+              ? "Documentos de desalojo a tarifa fija — una fracción del costo de un abogado"
+              : "Flat-fee eviction documents — a fraction of attorney cost"}
           </h1>
           <p className="mt-6 text-[var(--color-body-light)] text-lg leading-relaxed max-w-2xl">
             {es
-              ? "Una tarifa fija por servicio. Sin cobro por hora. Sin sorpresas. Una consulta gratis y un presupuesto exacto antes de empezar."
-              : "One flat fee per service. No hourly billing. No surprises. A free consultation and an exact quote before you begin."}
+              ? "Una tarifa fija por servicio, para propietarios e inquilinos. Sin cobro por hora. Sin sorpresas. Una consulta gratis y un presupuesto exacto antes de empezar."
+              : "One flat fee per service — for landlords and tenants. No hourly billing. No surprises. A free consultation and an exact quote before you begin."}
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link

@@ -46,27 +46,27 @@ export const COUNTIES: County[] = [
       "Sebastopol",
       "Cloverdale",
     ],
-    topServiceIds: ["divorce", "eviction", "living-trust", "probate"],
+    topServiceIds: ["eviction-landlord", "eviction-tenant"],
     intro:
-      "Sonoma County is our home. As a Registered Legal Document Assistant (LDA #87) based here, we prepare court and legal documents for Santa Rosa, Petaluma, and communities across the county — accurately, affordably, and at your direction.",
+      "Sonoma County is our home. As a Registered Legal Document Assistant (LDA #87) based here, we prepare California eviction (unlawful detainer) paperwork for both landlords and tenants across Santa Rosa, Petaluma, and communities countywide — accurately, affordably, and at your direction.",
     introEs:
-      "El Condado de Sonoma es nuestra sede. Como Asistente Legal Registrado (LDA #87) con base aquí, preparamos documentos judiciales y legales para Santa Rosa, Petaluma y comunidades de todo el condado — con precisión, a precio accesible y según sus instrucciones.",
+      "El Condado de Sonoma es nuestra sede. Como Asistente Legal Registrado (LDA #87) con base aquí, preparamos trámites de desalojo (unlawful detainer) en California tanto para propietarios como para inquilinos en Santa Rosa, Petaluma y comunidades de todo el condado — con precisión, a precio accesible y según sus instrucciones.",
     local:
-      "Filings for Sonoma County residents generally go through the Superior Court of California, County of Sonoma, in Santa Rosa, which handles family law, unlawful detainer (eviction), probate, and civil matters. Many local families also come to us for living trusts and deeds after buying property or rebuilding — we make sure the paperwork meets the court's and county recorder's requirements the first time.",
+      "Unlawful detainer (eviction) cases for Sonoma County are filed at the Superior Court of California, County of Sonoma, in Santa Rosa. For landlords, we prepare the required notices, the UD-100 complaint, and the summons; for tenants who've been served, we prepare the Answer (UD-105) and fee-waiver forms — all formatted correctly for that court. Eviction deadlines are strict on both sides, so getting the paperwork right the first time is what keeps your case from stalling or restarting.",
     localEs:
-      "Los trámites de los residentes del Condado de Sonoma generalmente se presentan ante el Tribunal Superior de California, Condado de Sonoma, en Santa Rosa, que maneja derecho familiar, desalojos (unlawful detainer), sucesiones y asuntos civiles. Muchas familias locales también acuden a nosotros para fideicomisos en vida y escrituras después de comprar una propiedad o reconstruir — nos aseguramos de que los trámites cumplan con los requisitos del tribunal y del registrador del condado desde el principio.",
+      "Los casos de desalojo (unlawful detainer) del Condado de Sonoma se presentan ante el Tribunal Superior de California, Condado de Sonoma, en Santa Rosa. Para propietarios, preparamos los avisos requeridos, la demanda UD-100 y la citación; para inquilinos que han sido notificados, preparamos la Respuesta (UD-105) y los formularios de exención de tarifas — todo con el formato correcto para ese tribunal. Los plazos de desalojo son estrictos para ambas partes, así que preparar los trámites bien desde el principio es lo que evita que su caso se detenga o se reinicie.",
     faqs: [
       {
-        q: "Where do I file legal documents in Sonoma County?",
-        qEs: "¿Dónde presento documentos legales en el Condado de Sonoma?",
-        a: "Most cases are filed at the Superior Court of California, County of Sonoma, in Santa Rosa. We prepare your documents correctly for that court; you review, sign, and file them (or file online where the court allows it).",
-        aEs: "La mayoría de los casos se presentan en el Tribunal Superior de California, Condado de Sonoma, en Santa Rosa. Preparamos sus documentos correctamente para ese tribunal; usted los revisa, firma y presenta (o los presenta en línea donde el tribunal lo permita).",
+        q: "Where do I file an eviction case in Sonoma County?",
+        qEs: "¿Dónde presento un caso de desalojo en el Condado de Sonoma?",
+        a: "Unlawful detainer cases are filed at the Superior Court of California, County of Sonoma, in Santa Rosa. We prepare your documents correctly for that court; you review, sign, and file them (or file online where the court allows it).",
+        aEs: "Los casos de desalojo (unlawful detainer) se presentan en el Tribunal Superior de California, Condado de Sonoma, en Santa Rosa. Preparamos sus documentos correctamente para ese tribunal; usted los revisa, firma y presenta (o los presenta en línea donde el tribunal lo permita).",
       },
       {
-        q: "Do you serve all of Sonoma County?",
-        qEs: "¿Sirven a todo el Condado de Sonoma?",
-        a: "Yes — Santa Rosa, Petaluma, Rohnert Park, Windsor, Healdsburg, Sonoma, Sebastopol, Cloverdale, and everywhere in between. We also offer remote service, so you don't have to come to us.",
-        aEs: "Sí — Santa Rosa, Petaluma, Rohnert Park, Windsor, Healdsburg, Sonoma, Sebastopol, Cloverdale y todo lo que hay entre ellos. También ofrecemos servicio remoto, así que no tiene que venir a nuestra oficina.",
+        q: "Do you help both landlords and tenants in Sonoma County?",
+        qEs: "¿Ayudan tanto a propietarios como a inquilinos en el Condado de Sonoma?",
+        a: "Yes — we prepare eviction paperwork for landlords filing a case and for tenants who've been served and need to respond on time, anywhere from Santa Rosa to Cloverdale. We prepare documents at your direction; we are not attorneys and don't represent either side. Remote service is available, so you don't have to come to us.",
+        aEs: "Sí — preparamos trámites de desalojo para propietarios que presentan un caso y para inquilinos que han sido notificados y necesitan responder a tiempo, desde Santa Rosa hasta Cloverdale. Preparamos los documentos según sus instrucciones; no somos abogados y no representamos a ninguna de las partes. El servicio remoto está disponible, así que no tiene que venir a nuestra oficina.",
       },
     ],
   },
@@ -86,27 +86,27 @@ export const COUNTIES: County[] = [
       "Sausalito",
       "Tiburon",
     ],
-    topServiceIds: ["living-trust", "deeds", "probate", "wills"],
+    topServiceIds: ["eviction-landlord", "eviction-tenant"],
     intro:
-      "We prepare legal documents for Marin County residents — from San Rafael and Novato to Mill Valley and Tiburon. With Marin's high property values, estate planning and probate paperwork are especially common, and we handle them at a fraction of law-firm cost.",
+      "We prepare California eviction (unlawful detainer) paperwork for Marin County — from San Rafael and Novato to Mill Valley and Tiburon — for landlords bringing a case and for tenants who've been served and need to respond. Accurate, court-ready documents at a fraction of law-firm cost.",
     introEs:
-      "Preparamos documentos legales para residentes del Condado de Marin — desde San Rafael y Novato hasta Mill Valley y Tiburon. Con los altos valores de propiedad de Marin, los trámites de planificación patrimonial y sucesión son especialmente comunes, y los manejamos por una fracción del costo de un bufete.",
+      "Preparamos trámites de desalojo (unlawful detainer) en California para el Condado de Marin — desde San Rafael y Novato hasta Mill Valley y Tiburon — para propietarios que presentan un caso y para inquilinos que han sido notificados y necesitan responder. Documentos listos para el tribunal por una fracción del costo de un bufete.",
     local:
-      "Marin County court filings go through the Superior Court of California, County of Marin, at the Civic Center in San Rafael. Because home values here are high, a properly funded living trust can save families a great deal of time and cost by avoiding probate — and when probate is needed, correct paperwork keeps it moving. We also prepare grant, quitclaim, and trust-transfer deeds for the county recorder.",
+      "Marin County unlawful detainer cases are filed at the Superior Court of California, County of Marin, at the Civic Center in San Rafael. For landlords, we prepare the required notices and the unlawful detainer complaint; for tenants, we prepare the Answer (UD-105) and a fee-waiver request if you qualify. A single error in an eviction notice or a missed tenant response deadline can change the outcome, so we make sure the paperwork is complete and correctly formatted the first time.",
     localEs:
-      "Los trámites judiciales del Condado de Marin se presentan ante el Tribunal Superior de California, Condado de Marin, en el Civic Center de San Rafael. Como los valores de las viviendas aquí son altos, un fideicomiso en vida debidamente financiado puede ahorrarles a las familias mucho tiempo y costo al evitar la sucesión — y cuando la sucesión es necesaria, los trámites correctos la mantienen avanzando. También preparamos escrituras de concesión, finiquito (quitclaim) y transferencia a fideicomiso para el registrador del condado.",
+      "Los casos de desalojo (unlawful detainer) del Condado de Marin se presentan ante el Tribunal Superior de California, Condado de Marin, en el Civic Center de San Rafael. Para propietarios, preparamos los avisos requeridos y la demanda de desalojo; para inquilinos, preparamos la Respuesta (UD-105) y una solicitud de exención de tarifas si califica. Un solo error en un aviso de desalojo o un plazo de respuesta vencido puede cambiar el resultado, así que nos aseguramos de que los trámites estén completos y con el formato correcto desde el principio.",
     faqs: [
       {
-        q: "Why is a living trust worth it in Marin County?",
-        qEs: "¿Por qué vale la pena un fideicomiso en vida en el Condado de Marin?",
-        a: "California probate costs are set as a percentage of the estate's value, so in a high-value county like Marin a living trust that avoids probate can save your family significant money and months of court time. We prepare the trust at your direction.",
-        aEs: "Los costos de sucesión en California se establecen como un porcentaje del valor del patrimonio, así que en un condado de alto valor como Marin, un fideicomiso en vida que evita la sucesión puede ahorrarle a su familia dinero significativo y meses de tiempo judicial. Preparamos el fideicomiso según sus instrucciones.",
+        q: "Where are Marin County eviction cases heard?",
+        qEs: "¿Dónde se atienden los casos de desalojo del Condado de Marin?",
+        a: "At the Superior Court of California, County of Marin, at the Civic Center in San Rafael. We prepare the landlord or tenant paperwork correctly for that court; you review, sign, and file it.",
+        aEs: "En el Tribunal Superior de California, Condado de Marin, en el Civic Center de San Rafael. Preparamos los trámites del propietario o del inquilino correctamente para ese tribunal; usted los revisa, firma y presenta.",
       },
       {
-        q: "Do you prepare deeds for Marin County property?",
-        qEs: "¿Preparan escrituras para propiedades del Condado de Marin?",
-        a: "Yes — grant deeds, quitclaim deeds, interspousal transfers, and trust-transfer deeds, together with the Preliminary Change of Ownership Report the county recorder requires. You record them with the Marin County Recorder.",
-        aEs: "Sí — escrituras de concesión, de finiquito (quitclaim), transferencias interconyugales y de transferencia a fideicomiso, junto con el Informe Preliminar de Cambio de Propiedad que exige el registrador del condado. Usted las registra con el Registrador del Condado de Marin.",
+        q: "I'm a Marin tenant who was just served — how fast do I need to act?",
+        qEs: "Soy inquilino en Marin y me acaban de notificar — ¿qué tan rápido debo actuar?",
+        a: "Quickly. Under California law a tenant generally has 10 court days to respond after being personally served with an unlawful detainer — weekends and court holidays don't count, and missing the deadline can let the landlord win by default. Contact us as soon as you're served and we'll prepare your response at your direction.",
+        aEs: "Rápido. Bajo la ley de California, un inquilino generalmente tiene 10 días hábiles judiciales para responder después de ser notificado en persona con un desalojo — los fines de semana y días festivos del tribunal no cuentan, y perder el plazo puede permitir que el propietario gane por rebeldía. Contáctenos tan pronto como le notifiquen y prepararemos su respuesta según sus instrucciones.",
       },
     ],
   },
@@ -123,27 +123,27 @@ export const COUNTIES: County[] = [
       "Calistoga",
       "Yountville",
     ],
-    topServiceIds: ["living-trust", "deeds", "divorce", "eviction"],
+    topServiceIds: ["eviction-landlord", "eviction-tenant"],
     intro:
-      "We prepare legal and court documents for Napa County — the city of Napa, American Canyon, St. Helena, Calistoga, and Yountville. We serve the county's English- and Spanish-speaking communities alike, in the language you're most comfortable with.",
+      "We prepare California eviction (unlawful detainer) paperwork for Napa County — the city of Napa, American Canyon, St. Helena, Calistoga, and Yountville — for both landlords and tenants. We serve the county's English- and Spanish-speaking communities alike, in the language you're most comfortable with.",
     introEs:
-      "Preparamos documentos legales y judiciales para el Condado de Napa — la ciudad de Napa, American Canyon, St. Helena, Calistoga y Yountville. Servimos por igual a las comunidades de habla inglesa y española del condado, en el idioma con el que se sienta más cómodo.",
+      "Preparamos trámites de desalojo (unlawful detainer) en California para el Condado de Napa — la ciudad de Napa, American Canyon, St. Helena, Calistoga y Yountville — tanto para propietarios como para inquilinos. Servimos por igual a las comunidades de habla inglesa y española del condado, en el idioma con el que se sienta más cómodo.",
     local:
-      "Napa County cases are filed at the Superior Court of California, County of Napa, in the city of Napa, covering family law, unlawful detainer, and probate. Napa Valley's property values make living trusts and deeds a frequent need, while the county's active rental market means eviction (unlawful detainer) paperwork comes up often — we prepare both, and everything is available in Spanish.",
+      "Napa County unlawful detainer cases are filed at the Superior Court of California, County of Napa, in the city of Napa. The county's active rental market means eviction paperwork comes up often on both sides — we prepare the landlord's notices and complaint as well as the tenant's Answer (UD-105) and fee-waiver forms, and everything is available in Spanish.",
     localEs:
-      "Los casos del Condado de Napa se presentan ante el Tribunal Superior de California, Condado de Napa, en la ciudad de Napa, cubriendo derecho familiar, desalojos y sucesiones. Los valores de propiedad de Napa Valley hacen que los fideicomisos en vida y las escrituras sean una necesidad frecuente, mientras que el activo mercado de alquiler del condado significa que los trámites de desalojo (unlawful detainer) surgen a menudo — preparamos ambos, y todo está disponible en español.",
+      "Los casos de desalojo (unlawful detainer) del Condado de Napa se presentan ante el Tribunal Superior de California, Condado de Napa, en la ciudad de Napa. El activo mercado de alquiler del condado hace que los trámites de desalojo surjan a menudo en ambas partes — preparamos los avisos y la demanda del propietario, así como la Respuesta (UD-105) y los formularios de exención de tarifas del inquilino, y todo está disponible en español.",
     faqs: [
       {
         q: "¿Ofrecen servicio en español en el Condado de Napa?",
         qEs: "¿Ofrecen servicio en español en el Condado de Napa?",
-        a: "Yes — we prepare documents and communicate in both English and Spanish. Our full intake, service pages, and follow-up are available in Spanish for Napa County clients.",
-        aEs: "Sí — preparamos documentos y nos comunicamos en inglés y español. Nuestro formulario completo, las páginas de servicios y el seguimiento están disponibles en español para clientes del Condado de Napa.",
+        a: "Yes — we prepare eviction documents and communicate in both English and Spanish. Our full intake, service pages, and follow-up are available in Spanish for Napa County clients.",
+        aEs: "Sí — preparamos documentos de desalojo y nos comunicamos en inglés y español. Nuestro formulario completo, las páginas de servicios y el seguimiento están disponibles en español para clientes del Condado de Napa.",
       },
       {
-        q: "Can you help a Napa County landlord with an eviction?",
-        qEs: "¿Pueden ayudar a un propietario del Condado de Napa con un desalojo?",
-        a: "Yes. We prepare the required notices and the unlawful detainer court forms for filing at the Napa County court, at your direction. Getting the notice and paperwork exactly right avoids delays that can restart the process.",
-        aEs: "Sí. Preparamos los avisos requeridos y los formularios judiciales de desalojo (unlawful detainer) para presentar en el tribunal del Condado de Napa, según sus instrucciones. Preparar el aviso y los trámites exactamente bien evita retrasos que pueden reiniciar el proceso.",
+        q: "Can you help with a Napa County eviction — landlord or tenant?",
+        qEs: "¿Pueden ayudar con un desalojo en el Condado de Napa — propietario o inquilino?",
+        a: "Yes, either side. For landlords, we prepare the required notices and the unlawful detainer court forms for filing at the Napa County court; for tenants who've been served, we prepare the Answer and fee-waiver forms so you can respond before the deadline. We prepare documents at your direction — we are not attorneys.",
+        aEs: "Sí, cualquiera de las partes. Para propietarios, preparamos los avisos requeridos y los formularios judiciales de desalojo para presentar en el tribunal del Condado de Napa; para inquilinos que han sido notificados, preparamos la Respuesta y los formularios de exención de tarifas para que pueda responder antes del plazo. Preparamos los documentos según sus instrucciones — no somos abogados.",
       },
     ],
   },
@@ -162,27 +162,27 @@ export const COUNTIES: County[] = [
       "Dixon",
       "Rio Vista",
     ],
-    topServiceIds: ["eviction", "divorce", "small-claims", "name-change"],
+    topServiceIds: ["eviction-landlord", "eviction-tenant"],
     intro:
-      "We prepare court and legal documents for Solano County — Vallejo, Fairfield, Vacaville, Benicia, and the surrounding communities. From family law to small claims and eviction paperwork, we help you file correctly without the cost of a law firm.",
+      "We prepare California eviction (unlawful detainer) paperwork for Solano County — Vallejo, Fairfield, Vacaville, Benicia, and the surrounding communities — for both landlords and tenants. We help you file correctly and on time, without the cost of a law firm.",
     introEs:
-      "Preparamos documentos judiciales y legales para el Condado de Solano — Vallejo, Fairfield, Vacaville, Benicia y las comunidades cercanas. Desde derecho familiar hasta reclamos menores y trámites de desalojo, le ayudamos a presentar correctamente sin el costo de un bufete de abogados.",
+      "Preparamos trámites de desalojo (unlawful detainer) en California para el Condado de Solano — Vallejo, Fairfield, Vacaville, Benicia y las comunidades cercanas — tanto para propietarios como para inquilinos. Le ayudamos a presentar correctamente y a tiempo, sin el costo de un bufete de abogados.",
     local:
-      "Solano County filings go through the Superior Court of California, County of Solano, in Fairfield, with a branch in Vallejo. The county's active rental market makes eviction (unlawful detainer) paperwork common, and its courts handle a steady volume of family law, small claims, and name-change cases — all of which we prepare at your direction.",
+      "Solano County unlawful detainer cases are filed at the Superior Court of California, County of Solano, in Fairfield, with a branch in Vallejo. The county's active rental market makes eviction paperwork common on both sides — we prepare the landlord's notices and complaint and the tenant's Answer (UD-105) and fee-waiver forms, all at your direction.",
     localEs:
-      "Los trámites del Condado de Solano se presentan ante el Tribunal Superior de California, Condado de Solano, en Fairfield, con una sucursal en Vallejo. El activo mercado de alquiler del condado hace comunes los trámites de desalojo (unlawful detainer), y sus tribunales manejan un volumen constante de casos de derecho familiar, reclamos menores y cambios de nombre — todos los cuales preparamos según sus instrucciones.",
+      "Los casos de desalojo (unlawful detainer) del Condado de Solano se presentan ante el Tribunal Superior de California, Condado de Solano, en Fairfield, con una sucursal en Vallejo. El activo mercado de alquiler del condado hace comunes los trámites de desalojo en ambas partes — preparamos los avisos y la demanda del propietario y la Respuesta (UD-105) y los formularios de exención de tarifas del inquilino, todo según sus instrucciones.",
     faqs: [
       {
-        q: "Where are Solano County cases heard?",
-        qEs: "¿Dónde se atienden los casos del Condado de Solano?",
-        a: "At the Superior Court of California, County of Solano, in Fairfield, with a branch courthouse in Vallejo. We prepare your documents for the correct location; you review, sign, and file them.",
-        aEs: "En el Tribunal Superior de California, Condado de Solano, en Fairfield, con un tribunal sucursal en Vallejo. Preparamos sus documentos para la ubicación correcta; usted los revisa, firma y presenta.",
+        q: "Where are Solano County eviction cases heard?",
+        qEs: "¿Dónde se atienden los casos de desalojo del Condado de Solano?",
+        a: "At the Superior Court of California, County of Solano, in Fairfield, with a branch courthouse in Vallejo. We prepare your landlord or tenant eviction documents for the correct location; you review, sign, and file them.",
+        aEs: "En el Tribunal Superior de California, Condado de Solano, en Fairfield, con un tribunal sucursal en Vallejo. Preparamos sus documentos de desalojo de propietario o inquilino para la ubicación correcta; usted los revisa, firma y presenta.",
       },
       {
-        q: "How much can I sue for in Solano County small claims?",
-        qEs: "¿Por cuánto puedo demandar en reclamos menores del Condado de Solano?",
-        a: "California small claims limits apply countywide — generally up to $12,500 for individuals. We prepare the plaintiff or defendant paperwork for the Solano County court at your direction.",
-        aEs: "Los límites de reclamos menores de California aplican en todo el condado — generalmente hasta $12,500 para individuos. Preparamos los trámites de demandante o demandado para el tribunal del Condado de Solano según sus instrucciones.",
+        q: "Do you help Solano County tenants respond to an eviction?",
+        qEs: "¿Ayudan a los inquilinos del Condado de Solano a responder a un desalojo?",
+        a: "Yes. If you've been served with an unlawful detainer in Solano County, we prepare your Answer (UD-105) and a fee-waiver request if you qualify, so you can respond within the court's deadline. We prepare documents at your direction — we're not attorneys and don't give legal advice.",
+        aEs: "Sí. Si le han notificado un desalojo (unlawful detainer) en el Condado de Solano, preparamos su Respuesta (UD-105) y una solicitud de exención de tarifas si califica, para que pueda responder dentro del plazo del tribunal. Preparamos los documentos según sus instrucciones — no somos abogados y no damos asesoría legal.",
       },
     ],
   },

@@ -28,9 +28,9 @@ const playfair = Playfair_Display({
   display: "swap",
 });
 
-const TITLE = "Sonoma County Legal Document Assistant | Divorce, Eviction & Trusts";
+const TITLE = "California Eviction Paperwork — Landlords & Tenants";
 const DESCRIPTION =
-  "Registered Legal Document Assistant (LDA #87) in Sonoma County, serving the greater North Bay. Divorce, eviction, living trusts, wills, probate, power of attorney & more. Call (707) 318-7031.";
+  "Eviction & unlawful detainer document preparation for California landlords and tenants. Registered LDA #87, Sonoma County. Served? We prepare your response fast.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -40,19 +40,18 @@ export const metadata: Metadata = {
   },
   description: DESCRIPTION,
   keywords: [
-    "legal document assistant",
-    "LDA Sonoma County",
-    "Sonoma County legal document assistant",
-    "North Bay legal document help",
-    "Napa County LDA",
-    "Marin County LDA",
-    "divorce paperwork Santa Rosa",
-    "eviction forms California",
-    "document preparation Santa Rosa CA",
+    "eviction paperwork California",
+    "unlawful detainer forms California",
+    "eviction help Sonoma County",
+    "landlord eviction documents",
+    "tenant eviction response",
+    "answer unlawful detainer UD-105",
+    "3-day notice to pay or quit",
+    "how to respond to an eviction California",
+    "eviction document preparation",
     "registered LDA California",
-    "living trust preparation",
-    "will preparation Sonoma County",
-    "probate document preparation",
+    "unlawful detainer document assistant",
+    "North Bay eviction help",
   ],
   authors: [{ name: "California Legal Document Excellence, LLC" }],
   creator: "California Legal Document Excellence, LLC",
@@ -63,7 +62,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description:
-      "Registered LDA #87 in Sonoma County, serving the greater North Bay. Divorce, eviction, living trusts, wills, probate & more. Free consultation.",
+      "Eviction & unlawful detainer paperwork for California landlords and tenants. Registered LDA #87, Sonoma County. Free consultation.",
     type: "website",
     locale: "en_US",
     url: SITE_URL,
@@ -73,7 +72,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: TITLE,
     description:
-      "Registered LDA #87 in Sonoma County, serving the greater North Bay. Divorce, eviction, trusts, wills, probate & more.",
+      "Eviction & unlawful detainer paperwork for California landlords and tenants. Registered LDA #87, Sonoma County. Served with an eviction? We prepare your response fast.",
   },
   robots: {
     index: true,

@@ -1,7 +1,7 @@
-// Educational guides. These target informational searches ("how to file an
-// uncontested divorce in California") and funnel readers to the relevant
-// service page + intake. Content is general process information, NOT legal
-// advice — every guide keeps that framing, consistent with our LDA role.
+// Educational guides. These target informational searches ("how to respond to
+// an eviction in California") and funnel readers to the relevant service page +
+// intake. Content is general process information, NOT legal advice — every
+// guide keeps that framing, consistent with our LDA role.
 //
 // Bilingual, data-driven (same pattern as services/counties) so each guide
 // renders EN at /guides/[slug] and ES at /es/guides/[slug].
@@ -43,101 +43,6 @@ export type Guide = {
 
 export const GUIDES: Guide[] = [
   {
-    slug: "how-to-file-uncontested-divorce-california",
-    title: "How to File for an Uncontested Divorce in California",
-    titleEs: "Cómo Solicitar un Divorcio Sin Oposición en California",
-    description:
-      "A plain-English overview of the uncontested divorce process in California — residency, forms, the six-month waiting period, and how document preparation helps.",
-    descriptionEs:
-      "Una explicación clara del proceso de divorcio sin oposición en California — residencia, formularios, el período de espera de seis meses y cómo ayuda la preparación de documentos.",
-    summary:
-      "The steps, forms, and timeline for an uncontested California divorce — and where a document assistant fits in.",
-    summaryEs:
-      "Los pasos, formularios y plazos de un divorcio sin oposición en California — y dónde encaja un asistente de documentos.",
-    relatedServiceId: "divorce",
-    published: "2026-07-08",
-    intro:
-      "An uncontested divorce — where both spouses agree on the terms — is the most straightforward way to end a marriage in California, and many couples complete it without hiring an attorney. This guide walks through the general process so you know what to expect. It is general information, not legal advice; as a Registered Legal Document Assistant, we prepare your forms at your direction.",
-    introEs:
-      "Un divorcio sin oposición — en el que ambos cónyuges están de acuerdo con los términos — es la forma más sencilla de terminar un matrimonio en California, y muchas parejas lo completan sin contratar a un abogado. Esta guía explica el proceso general para que sepa qué esperar. Es información general, no asesoría legal; como Asistente Legal Registrado, preparamos sus formularios según sus instrucciones.",
-    sections: [
-      {
-        heading: "1. Confirm the residency requirement",
-        headingEs: "1. Confirme el requisito de residencia",
-        body: [
-          "To file for divorce in California, at least one spouse must have lived in the state for the past six months and in the county where you file for the past three months.",
-          "If you don't meet the residency requirement yet, you may still be able to file for a legal separation and amend it to a divorce later.",
-        ],
-        bodyEs: [
-          "Para solicitar el divorcio en California, al menos un cónyuge debe haber vivido en el estado durante los últimos seis meses y en el condado donde presenta durante los últimos tres meses.",
-          "Si aún no cumple con el requisito de residencia, es posible que pueda solicitar una separación legal y convertirla en divorcio más adelante.",
-        ],
-      },
-      {
-        heading: "2. Prepare and file the petition",
-        headingEs: "2. Prepare y presente la petición",
-        body: [
-          "The case starts with a Petition (form FL-100) and, when there are children, related custody and support forms. You file these with the superior court in your county and pay the filing fee (a fee waiver is available if you qualify).",
-          "This is where accurate paperwork matters most — errors or missing forms are a common reason petitions get rejected and delayed.",
-        ],
-        bodyEs: [
-          "El caso comienza con una Petición (formulario FL-100) y, cuando hay hijos, formularios relacionados de custodia y manutención. Los presenta ante el tribunal superior de su condado y paga la tarifa de presentación (hay una exención de tarifa disponible si califica).",
-          "Aquí es donde los trámites correctos importan más — los errores o formularios faltantes son una razón común por la que se rechazan y retrasan las peticiones.",
-        ],
-      },
-      {
-        heading: "3. Serve your spouse",
-        headingEs: "3. Notifique a su cónyuge",
-        body: [
-          "The other spouse must be formally served with the paperwork by someone over 18 who is not part of the case. In an uncontested divorce, the served spouse often signs a form acknowledging receipt and agreeing not to contest.",
-          "Proper service is legally important — the six-month clock (below) starts from the date of service.",
-        ],
-        bodyEs: [
-          "El otro cónyuge debe ser notificado formalmente con los documentos por alguien mayor de 18 años que no sea parte del caso. En un divorcio sin oposición, el cónyuge notificado a menudo firma un formulario reconociendo la recepción y aceptando no oponerse.",
-          "La notificación adecuada es legalmente importante — el reloj de seis meses (más abajo) comienza desde la fecha de notificación.",
-        ],
-      },
-      {
-        heading: "4. Exchange financial disclosures",
-        headingEs: "4. Intercambien declaraciones financieras",
-        body: [
-          "Both spouses must exchange declarations of their income, expenses, assets, and debts. This step is required even when everything is agreed — the court needs it to finalize the divorce.",
-          "A written marital settlement agreement records how you're dividing property, debts, and support, and becomes part of the judgment.",
-        ],
-        bodyEs: [
-          "Ambos cónyuges deben intercambiar declaraciones de sus ingresos, gastos, bienes y deudas. Este paso es obligatorio incluso cuando todo está acordado — el tribunal lo necesita para finalizar el divorcio.",
-          "Un acuerdo de liquidación matrimonial por escrito registra cómo dividen los bienes, las deudas y la manutención, y se convierte en parte de la sentencia.",
-        ],
-      },
-      {
-        heading: "5. The six-month waiting period and judgment",
-        headingEs: "5. El período de espera de seis meses y la sentencia",
-        body: [
-          "California law imposes a mandatory six-month waiting period from the date the responding spouse is served before a divorce can be final. You can prepare and submit the judgment paperwork during this time.",
-          "Once the court approves the judgment and the waiting period has passed, the divorce is final.",
-        ],
-        bodyEs: [
-          "La ley de California impone un período de espera obligatorio de seis meses desde la fecha en que se notifica al cónyuge que responde antes de que un divorcio pueda finalizar. Puede preparar y presentar los documentos de la sentencia durante este tiempo.",
-          "Una vez que el tribunal aprueba la sentencia y ha pasado el período de espera, el divorcio es definitivo.",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        q: "Do both spouses have to agree for a divorce to be uncontested?",
-        qEs: "¿Ambos cónyuges deben estar de acuerdo para que un divorcio sea sin oposición?",
-        a: "Yes — an uncontested divorce means both spouses agree on the major terms (property, support, custody). If you can't agree, the case is contested and typically needs an attorney. We can still prepare the documents for an uncontested case at your direction.",
-        aEs: "Sí — un divorcio sin oposición significa que ambos cónyuges están de acuerdo con los términos principales (bienes, manutención, custodia). Si no pueden ponerse de acuerdo, el caso es disputado y normalmente necesita un abogado. Aún podemos preparar los documentos para un caso sin oposición según sus instrucciones.",
-      },
-      {
-        q: "Can it really be final in exactly six months?",
-        qEs: "¿Realmente puede finalizar en exactamente seis meses?",
-        a: "Six months is the earliest a California divorce can be final — the actual time depends on how quickly the paperwork is completed and the court's schedule. Getting the forms right the first time avoids delays that push it out further.",
-        aEs: "Seis meses es lo más pronto que un divorcio en California puede finalizar — el tiempo real depende de qué tan rápido se completen los trámites y del calendario del tribunal. Preparar los formularios correctamente desde el principio evita retrasos que lo alargan más.",
-      },
-    ],
-  },
-  {
     slug: "california-eviction-process-for-landlords",
     title: "The California Eviction Process for Landlords, Step by Step",
     titleEs: "El Proceso de Desalojo en California para Propietarios, Paso a Paso",
@@ -149,7 +54,7 @@ export const GUIDES: Guide[] = [
       "The notice, court forms, and timeline of a California unlawful detainer — and the errors that restart the clock.",
     summaryEs:
       "El aviso, los formularios judiciales y los plazos de un desalojo en California — y los errores que reinician el reloj.",
-    relatedServiceId: "eviction",
+    relatedServiceId: "eviction-landlord",
     published: "2026-07-08",
     intro:
       "Evicting a tenant in California means following the unlawful detainer process exactly — the rules are strict, and a single mistake in the notice or paperwork can force you to start over. This guide explains the general steps. It's general information, not legal advice; we prepare the notices and court forms at your direction.",
@@ -184,11 +89,11 @@ export const GUIDES: Guide[] = [
         heading: "3. Serve the tenant and await a response",
         headingEs: "3. Notifique al inquilino y espere una respuesta",
         body: [
-          "The tenant must be served with the complaint and summons. They then have a limited number of days to respond in writing.",
+          "The tenant must be served with the complaint and summons. They then have a limited number of days to respond in writing — 10 court days under current California law.",
           "If the tenant doesn't respond in time, you may be able to request a default judgment. If they do respond, the case proceeds to a hearing.",
         ],
         bodyEs: [
-          "El inquilino debe ser notificado con la demanda y la citación. Luego tiene un número limitado de días para responder por escrito.",
+          "El inquilino debe ser notificado con la demanda y la citación. Luego tiene un número limitado de días para responder por escrito — 10 días hábiles judiciales bajo la ley actual de California.",
           "Si el inquilino no responde a tiempo, es posible que pueda solicitar una sentencia en rebeldía. Si responde, el caso avanza a una audiencia.",
         ],
       },
@@ -221,85 +126,85 @@ export const GUIDES: Guide[] = [
     ],
   },
   {
-    slug: "living-trust-vs-will-california",
-    title: "Living Trust vs. Will in California: Which Do You Need?",
-    titleEs: "Fideicomiso en Vida vs. Testamento en California: ¿Cuál Necesita?",
+    slug: "how-to-respond-to-an-eviction-california",
+    title: "How to Respond to an Eviction in California (Tenants)",
+    titleEs: "Cómo Responder a un Desalojo en California (Inquilinos)",
     description:
-      "How a living trust and a will differ in California, how probate factors in, and how to decide which estate planning documents fit your situation.",
+      "Served with an unlawful detainer in California? Here's the response deadline, the Answer (UD-105), fee waivers, and what happens next — in plain English.",
     descriptionEs:
-      "Cómo se diferencian un fideicomiso en vida y un testamento en California, cómo influye la sucesión (probate) y cómo decidir qué documentos de planificación patrimonial se ajustan a su situación.",
+      "¿Le notificaron un desalojo (unlawful detainer) en California? Aquí está el plazo de respuesta, la Respuesta (UD-105), las exenciones de tarifas y qué sigue — en términos sencillos.",
     summary:
-      "How a will and a living trust differ, what probate means, and how to decide which one fits.",
+      "The deadline, the Answer form, and the steps to respond to a California eviction before you lose by default.",
     summaryEs:
-      "Cómo se diferencian un testamento y un fideicomiso en vida, qué significa la sucesión y cómo decidir cuál se ajusta.",
-    relatedServiceId: "living-trust",
-    published: "2026-07-08",
+      "El plazo, el formulario de Respuesta y los pasos para responder a un desalojo en California antes de perder por rebeldía.",
+    relatedServiceId: "eviction-tenant",
+    published: "2026-12-19",
     intro:
-      "'Should I get a will or a living trust?' is one of the most common estate planning questions in California. Both put your wishes in writing, but they work differently — especially when it comes to probate. This guide explains the difference in plain terms. It's general information, not legal advice; we prepare whichever documents you direct.",
+      "If you've been served with an eviction lawsuit (an unlawful detainer) in California, the most important thing to know is that you have a short, strict deadline to respond — and missing it can let the landlord win automatically. This guide explains the general process so you know what to do. It's general information, not legal advice; we prepare your response documents at your direction and are not attorneys.",
     introEs:
-      "'¿Debo tener un testamento o un fideicomiso en vida?' es una de las preguntas más comunes de planificación patrimonial en California. Ambos ponen sus deseos por escrito, pero funcionan de manera diferente — especialmente en cuanto a la sucesión (probate). Esta guía explica la diferencia en términos sencillos. Es información general, no asesoría legal; preparamos los documentos que usted indique.",
+      "Si le han notificado una demanda de desalojo (un unlawful detainer) en California, lo más importante que debe saber es que tiene un plazo corto y estricto para responder — y perderlo puede permitir que el propietario gane automáticamente. Esta guía explica el proceso general para que sepa qué hacer. Es información general, no asesoría legal; preparamos sus documentos de respuesta según sus instrucciones y no somos abogados.",
     sections: [
       {
-        heading: "What a will does",
-        headingEs: "Qué hace un testamento",
+        heading: "1. Act fast — you have a strict deadline",
+        headingEs: "1. Actúe rápido — tiene un plazo estricto",
         body: [
-          "A will states who receives your property, names an executor, and can nominate guardians for minor children. It only takes effect after death.",
-          "A will generally must go through probate — the public court process that validates the will and oversees distributing the estate, which can take many months.",
+          "Under California law (AB 2347, effective January 1, 2025), a tenant who is personally served with an unlawful detainer generally has 10 court days to file a response. Court days don't count weekends or court holidays, and the clock starts the day after you're served.",
+          "If you were served by mail or by posting-and-mailing, you may get additional time. Either way, don't wait — if you miss the deadline the landlord can ask the court to rule against you by default.",
         ],
         bodyEs: [
-          "Un testamento indica quién recibe sus bienes, nombra a un albacea y puede nominar tutores para hijos menores. Solo entra en vigor después del fallecimiento.",
-          "Un testamento generalmente debe pasar por la sucesión (probate) — el proceso judicial público que valida el testamento y supervisa la distribución del patrimonio, lo que puede tardar muchos meses.",
+          "Bajo la ley de California (AB 2347, vigente el 1 de enero de 2025), un inquilino notificado en persona con un unlawful detainer generalmente tiene 10 días hábiles judiciales para presentar una respuesta. Los días hábiles judiciales no cuentan fines de semana ni días festivos del tribunal, y el plazo empieza el día después de la notificación.",
+          "Si le notificaron por correo o por fijación-y-correo, puede recibir tiempo adicional. De cualquier manera, no espere — si pierde el plazo, el propietario puede pedir al tribunal que falle en su contra por rebeldía.",
         ],
       },
       {
-        heading: "What a living trust does",
-        headingEs: "Qué hace un fideicomiso en vida",
+        heading: "2. File the right response — usually an Answer (UD-105)",
+        headingEs: "2. Presente la respuesta correcta — normalmente una Respuesta (UD-105)",
         body: [
-          "A revocable living trust holds your assets during your life and passes them to your beneficiaries after death — generally without probate. You stay in control of everything while you're alive and can change it any time.",
-          "Avoiding probate can save your family significant time and cost, which is why trusts are popular in higher-value California counties.",
+          "The most common response is the Answer — Unlawful Detainer (form UD-105), which responds to the landlord's complaint and preserves your right to a trial. There are other responses in some situations, such as a motion to quash service.",
+          "The Answer is where you state your side and any defenses. We prepare it from the facts you give us — we can't tell you which defenses to raise, but we make sure the form is complete and correctly filed for the court.",
         ],
         bodyEs: [
-          "Un fideicomiso revocable en vida mantiene sus bienes durante su vida y los transfiere a sus beneficiarios después del fallecimiento — generalmente sin sucesión. Usted mantiene el control de todo mientras vive y puede cambiarlo en cualquier momento.",
-          "Evitar la sucesión puede ahorrarle a su familia tiempo y costo significativos, por lo que los fideicomisos son populares en los condados de California de mayor valor.",
+          "La respuesta más común es la Respuesta — Desalojo (formulario UD-105), que responde a la demanda del propietario y preserva su derecho a un juicio. Hay otras respuestas en algunas situaciones, como una moción para anular la notificación.",
+          "La Respuesta es donde usted expone su versión y cualquier defensa. La preparamos con los hechos que nos dé — no podemos decirle qué defensas presentar, pero nos aseguramos de que el formulario esté completo y presentado correctamente para el tribunal.",
         ],
       },
       {
-        heading: "How to decide",
-        headingEs: "Cómo decidir",
+        heading: "3. Ask for a fee waiver if you can't afford the filing fee",
+        headingEs: "3. Pida una exención de tarifas si no puede pagar la presentación",
         body: [
-          "As a general rule, people who own real estate or have larger estates often benefit from a living trust to avoid probate, while a will may be enough for simpler situations. Many people have both — a trust plus a 'pour-over' will that catches anything not in the trust.",
-          "Which is right for you is a personal and legal decision. We can't advise which to choose, but once you decide, we prepare the documents accurately.",
+          "There's a court filing fee to file your Answer, but California offers a fee waiver (Request to Waive Court Fees, form FW-001) for people who qualify based on income. The filing fee should never be the reason you can't respond in time.",
+          "We can prepare the fee-waiver request together with your Answer so you can file everything at once.",
         ],
         bodyEs: [
-          "Como regla general, las personas que poseen bienes inmuebles o tienen patrimonios más grandes a menudo se benefician de un fideicomiso en vida para evitar la sucesión, mientras que un testamento puede ser suficiente para situaciones más simples. Muchas personas tienen ambos — un fideicomiso más un testamento 'pour-over' que cubre lo que no esté en el fideicomiso.",
-          "Cuál es adecuado para usted es una decisión personal y legal. No podemos aconsejar cuál elegir, pero una vez que decida, preparamos los documentos con precisión.",
+          "Hay una tarifa de presentación para presentar su Respuesta, pero California ofrece una exención de tarifas (Solicitud de Exención de Tarifas Judiciales, formulario FW-001) para personas que califican según sus ingresos. La tarifa de presentación nunca debería ser la razón por la que no pueda responder a tiempo.",
+          "Podemos preparar la solicitud de exención de tarifas junto con su Respuesta para que pueda presentar todo a la vez.",
         ],
       },
       {
-        heading: "Don't forget a health care directive and power of attorney",
-        headingEs: "No olvide una directiva de atención médica y un poder notarial",
+        heading: "4. What happens after you file",
+        headingEs: "4. Qué sucede después de presentar",
         body: [
-          "A complete estate plan usually also includes an Advance Health Care Directive (who makes medical decisions if you can't) and a Power of Attorney (who handles finances). These work alongside a will or trust.",
-          "We can prepare these together with your will or trust so your plan is complete.",
+          "Once you file an Answer, the case is set for trial quickly — unlawful detainer moves fast. You'll want to gather your lease, payment records, photos, and any written communications with your landlord to bring with you.",
+          "We prepare your documents; you file them, appear at any hearing, and present your own case. We're not attorneys and don't represent you in court — if your case is complex, we can point you toward a licensed attorney.",
         ],
         bodyEs: [
-          "Un plan patrimonial completo generalmente también incluye una Directiva Anticipada de Atención Médica (quién toma decisiones médicas si usted no puede) y un Poder Notarial (quién maneja las finanzas). Estos funcionan junto con un testamento o fideicomiso.",
-          "Podemos preparar estos junto con su testamento o fideicomiso para que su plan esté completo.",
+          "Una vez que presenta una Respuesta, el caso se programa para juicio rápidamente — el unlawful detainer avanza rápido. Conviene reunir su contrato de arrendamiento, registros de pagos, fotos y cualquier comunicación escrita con su arrendador para llevar consigo.",
+          "Preparamos sus documentos; usted los presenta, comparece a cualquier audiencia y presenta su propio caso. No somos abogados y no le representamos en el tribunal — si su caso es complejo, podemos orientarle hacia un abogado con licencia.",
         ],
       },
     ],
     faqs: [
       {
-        q: "Is a living trust always better than a will?",
-        qEs: "¿Un fideicomiso en vida siempre es mejor que un testamento?",
-        a: "Not always — it depends on your assets and goals. A trust avoids probate but takes more to set up and 'fund'; a will is simpler but goes through probate. The right choice is personal, and we prepare whichever you direct.",
-        aEs: "No siempre — depende de sus bienes y objetivos. Un fideicomiso evita la sucesión pero requiere más para establecerse y 'financiarse'; un testamento es más simple pero pasa por la sucesión. La elección correcta es personal, y preparamos el que usted indique.",
+        q: "What happens if I miss the response deadline?",
+        qEs: "¿Qué pasa si pierdo el plazo de respuesta?",
+        a: "The landlord can ask the court for a default judgment, which can lead to a writ of possession and a sheriff lockout — often without you ever being heard. If a default was already entered, you may be able to ask the court to set it aside, but it's far better to respond on time. Contact us the moment you're served.",
+        aEs: "El propietario puede pedir al tribunal un fallo en rebeldía, que puede llevar a una orden de posesión y un desalojo por el alguacil — a menudo sin que usted sea escuchado. Si ya se dictó un fallo en rebeldía, es posible que pueda pedir al tribunal que lo anule, pero es mucho mejor responder a tiempo. Contáctenos en cuanto le notifiquen.",
       },
       {
-        q: "What does it mean to 'fund' a trust?",
-        qEs: "¿Qué significa 'financiar' un fideicomiso?",
-        a: "Funding means transferring your assets — like retitling real estate with a trust-transfer deed — into the trust's name. A trust only avoids probate for assets actually placed in it. We can prepare the trust transfer deed for real property.",
-        aEs: "Financiar significa transferir sus bienes — como cambiar el título de bienes inmuebles con una escritura de transferencia a fideicomiso — al nombre del fideicomiso. Un fideicomiso solo evita la sucesión de los bienes que realmente se colocan en él. Podemos preparar la escritura de transferencia a fideicomiso para bienes inmuebles.",
+        q: "Can you tell me what defense to use or represent me in court?",
+        qEs: "¿Pueden decirme qué defensa usar o representarme en el tribunal?",
+        a: "No. We are Registered Legal Document Assistants, not attorneys — we don't give legal advice, choose your defenses, or appear in court for you. We prepare your response documents accurately at your direction so you can file and appear yourself. If you need legal advice, we can refer you to a licensed attorney.",
+        aEs: "No. Somos Asistentes Legales Registrados, no abogados — no damos asesoría legal, no elegimos sus defensas ni comparecemos en el tribunal por usted. Preparamos sus documentos de respuesta con precisión según sus instrucciones para que usted pueda presentar y comparecer por su cuenta. Si necesita asesoría legal, podemos referirle a un abogado con licencia.",
       },
     ],
   },

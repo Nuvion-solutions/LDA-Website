@@ -6,17 +6,17 @@ import { CTABanner } from "@/components/sections/CTABanner";
 import { getServerLocale } from "@/lib/server-locale";
 
 export const metadata: Metadata = {
-  title: "Guides — California Legal Document Help",
+  title: "California Eviction Guides",
   description:
-    "Plain-English guides to common California legal processes — uncontested divorce, the eviction process, living trust vs. will, and more. From a Registered LDA #87.",
+    "Plain-English guides to California eviction (unlawful detainer) — for landlords filing a case and tenants who've been served. From a Registered LDA #87.",
   alternates: {
     canonical: "/guides",
     languages: { en: "/guides", es: "/es/guides", "x-default": "/guides" },
   },
   openGraph: {
-    title: "Guides | California Legal Document Excellence",
+    title: "Eviction Guides | California Legal Document Excellence",
     description:
-      "Plain-English guides to common California legal processes. From a Registered LDA #87.",
+      "Plain-English guides to the California eviction process, for landlords and tenants. From a Registered LDA #87.",
     url: "/guides",
     type: "website",
   },
@@ -35,13 +35,13 @@ export default async function GuidesPage() {
           </p>
           <h1 className="font-serif text-4xl md:text-6xl leading-tight max-w-3xl">
             {es
-              ? "Guías Claras de Procesos Legales en California"
-              : "Plain-English Guides to California Legal Processes"}
+              ? "Guías del Proceso de Desalojo en California"
+              : "Plain-English Guides to California Evictions"}
           </h1>
           <p className="mt-6 text-[var(--color-body-light)] text-base md:text-lg max-w-2xl leading-relaxed">
             {es
-              ? "Explicaciones claras de procesos comunes en California — qué esperar, qué formularios intervienen y dónde encaja la preparación de documentos. Información general, no asesoría legal."
-              : "Clear explanations of common California processes — what to expect, which forms are involved, and where document preparation fits in. General information, not legal advice."}
+              ? "Explicaciones claras del proceso de desalojo (unlawful detainer) en California — para propietarios que presentan un caso y para inquilinos que deben responder a tiempo. Qué esperar, qué formularios intervienen y dónde encaja la preparación de documentos. Información general, no asesoría legal."
+              : "Clear explanations of the California eviction (unlawful detainer) process — for landlords bringing a case and tenants who need to respond in time. What to expect, which forms are involved, and where document preparation fits in. General information, not legal advice."}
           </p>
         </div>
       </section>

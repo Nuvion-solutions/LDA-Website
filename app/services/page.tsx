@@ -16,36 +16,36 @@ import { getServerLocale } from "@/lib/server-locale";
 // text (the EN/ES arrays are parallel, so the index maps localized items back
 // to these keys). Internal links here pass topical relevance to the pages.
 const ITEM_LINKS: Record<string, string> = {
-  "Divorce & legal separation": "divorce-family-law",
-  "Child custody & visitation": "divorce-family-law",
-  "Child & spousal support (and modifications)": "divorce-family-law",
-  "Marital settlement agreements": "divorce-family-law",
-  Guardianships: "guardianship",
-  "Name changes": "name-change",
-  "Living trusts": "living-trust",
-  Wills: "wills-health-care-directives",
-  "Certification of trust": "living-trust",
-  "Health care directives": "wills-health-care-directives",
-  "Powers of attorney": "power-of-attorney",
-  Probate: "probate-documents",
-  "Evictions / unlawful detainer": "eviction-paperwork",
-  "Deeds & quitclaim deeds": "deeds-property-transfers",
-  "Small claims": "small-claims",
-  "Wage garnishments": "small-claims",
+  // Landlord-side forms → the landlord eviction page
+  "3-Day Notice to Pay or Quit": "landlord-eviction",
+  "3-Day Notice to Cure or Quit": "landlord-eviction",
+  "30-Day & 60-Day Notices": "landlord-eviction",
+  "Unlawful Detainer Complaint (UD-100)": "landlord-eviction",
+  "Summons — Unlawful Detainer (UD-105)": "landlord-eviction",
+  "Proof of Service": "landlord-eviction",
+  "Request for Entry of Default": "landlord-eviction",
+  "Writ of Possession": "landlord-eviction",
+  // Tenant-side forms → the tenant eviction page
+  "Answer — Unlawful Detainer (UD-105)": "tenant-eviction",
+  "Request to Waive Court Fees (FW-001)": "tenant-eviction",
+  "Request to Set Aside Default": "tenant-eviction",
+  "Prejudgment Claim of Right to Possession response": "tenant-eviction",
+  "Proof of Service of the response": "tenant-eviction",
+  "Stipulation / move-out agreement paperwork": "tenant-eviction",
 };
 
 export const metadata: Metadata = {
-  title: "Document Preparation Services",
+  title: "Eviction Document Preparation",
   description:
-    "Document preparation for divorce & family law, evictions, living trusts, wills, probate, powers of attorney, name changes, small claims, deeds & more. Registered LDA #87 serving Sonoma County & the North Bay.",
+    "California eviction (unlawful detainer) document preparation for landlords and tenants — 3-day notices, UD-100, UD-105 answers, fee waivers & more. LDA #87.",
   alternates: {
     canonical: "/services",
     languages: { en: "/services", es: "/es/services", "x-default": "/services" },
   },
   openGraph: {
-    title: "Document Preparation Services | California Legal Document Excellence",
+    title: "Eviction Document Preparation | California Legal Document Excellence",
     description:
-      "Divorce, eviction, living trust, wills, probate, power of attorney, DMV & tax document preparation. Registered LDA #87, Sonoma County.",
+      "Eviction & unlawful detainer paperwork for California landlords and tenants. Registered LDA #87, Sonoma County, serving all of California.",
     url: "/services",
     type: "website",
   },

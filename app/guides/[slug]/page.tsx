@@ -26,7 +26,7 @@ export async function generateMetadata({
   if (!guide) return {};
 
   return {
-    title: { absolute: `${guide.title} | California LDA Guide` },
+    title: { absolute: guide.title },
     description: guide.description,
     alternates: {
       canonical: `/guides/${slug}`,

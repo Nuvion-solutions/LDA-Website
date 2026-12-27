@@ -12,6 +12,8 @@ const en = {
   // Nav
   nav_home: "Home",
   nav_services: "Services",
+  nav_landlords: "For Landlords",
+  nav_tenants: "For Tenants",
   nav_about: "About",
   nav_pricing: "Pricing",
   nav_cta: "Start Your Intake",
@@ -20,27 +22,28 @@ const en = {
   nav_menu_close: "Close menu",
 
   // Hero
-  hero_label: "Registered Legal Document Assistant · LDA #87 · Sonoma County",
-  hero_headline_1: "Professional Document",
-  hero_headline_2: "Preparation You Can",
-  hero_headline_3: "Count On.",
+  hero_label:
+    "Eviction & Unlawful Detainer Paperwork · Registered LDA #87 · Sonoma County",
+  hero_headline_1: "California Eviction",
+  hero_headline_2: "Paperwork for",
+  hero_headline_3: "Landlords & Tenants.",
   hero_subhead:
-    "California Legal Document Excellence, LLC helps individuals and families prepare court forms, documents, and administrative paperwork — accurately, at your direction, and fast, with most matters court-ready in as little as 48 hours. We serve clients across California — in person in the North Bay or entirely remotely.",
+    "Whether you're a landlord starting an eviction or a tenant who's been served and needs to respond on a deadline, we prepare your California unlawful detainer documents accurately and fast — court-ready in as little as 48 hours, at your direction. Serving the North Bay in person and all of California remotely.",
   hero_cta_primary: "Start Your Intake",
   hero_cta_secondary: "Call",
   hero_trust_1: "Registered & Bonded LDA #87",
-  hero_trust_2: "Locally Owned · Serving All of California",
+  hero_trust_2: "Both Landlords & Tenants",
   hero_trust_3: "Free Consultation",
   hero_trust_4: "Court-Ready in 48 Hours",
-  hero_trust_5: "Attorney Referrals Available",
+  hero_trust_5: "Serving All of California",
   remote_statewide:
     "Serving clients across California — in the North Bay in person, or anywhere in the state remotely.",
 
   // Services preview
-  services_eyebrow: "Our Services",
-  services_heading: "How We Can Help",
+  services_eyebrow: "Who We Help",
+  services_heading: "Landlords & Tenants",
   services_sub:
-    "We prepare a wide range of court and administrative documents at your direction — clean, polished, and ready for your review.",
+    "Two different situations, one focus: getting your California eviction paperwork right. Choose the side that fits you.",
   services_learn_more: "Learn More",
 
   // Process
@@ -82,9 +85,9 @@ const en = {
   faq_heading: "Frequently Asked Questions",
 
   // CTA banner
-  cta_heading: "Ready to Get Your Documents Prepared?",
+  cta_heading: "Ready to Get Your Eviction Paperwork Done?",
   cta_sub:
-    "Start with a free consultation — flat-fee pricing, court-ready documents, and a same-day response. No obligation.",
+    "Start with a free consultation — flat-fee pricing, court-ready eviction documents, and a same-day response. Landlords and tenants welcome. No obligation.",
   cta_button: "Start Your Intake",
 
   // Footer
@@ -121,7 +124,7 @@ const en = {
   intake_step_label: "Step",
   intake_step_of: "of",
   intake_step_1: "Contact",
-  intake_step_2: "Service",
+  intake_step_2: "Your Eviction",
   intake_step_3: "Details",
   intake_step_4: "General",
   intake_step_5: "Confirm",
@@ -215,9 +218,9 @@ const en = {
 
   // Services page
   services_page_eyebrow: "What We Prepare",
-  services_page_h1: "Document Preparation Services",
+  services_page_h1: "Eviction Document Preparation",
   services_page_sub:
-    "We prepare court forms, administrative paperwork, and other documents at your direction. Below is a complete list of the document types we work with.",
+    "We focus exclusively on California eviction (unlawful detainer) paperwork — for landlords bringing a case and for tenants responding to one. Choose your side below, or see the full list of forms we prepare.",
   services_page_what_it_is: "What It Is",
   services_page_documents: "Documents We Prepare",
   services_page_who_for: "Who This Is For",
@@ -225,28 +228,28 @@ const en = {
   services_page_note_body:
     "We prepare documents at your direction. We do not provide legal advice.",
   services_page_get_help: "Get Help With",
-  services_more_eyebrow: "Full Range",
-  services_more_h2: "We Also Prepare Documents For",
+  services_more_eyebrow: "Every Form",
+  services_more_h2: "Eviction Forms We Prepare",
   services_more_sub:
-    "Legal Document Assistants are trained across many areas. Beyond the services above, we prepare a wide range of California legal documents at your direction.",
+    "From the first notice to the final response, here are the California unlawful detainer documents we prepare at your direction — for both sides of an eviction.",
   services_more_foot:
-    "Don't see what you need? Chances are we can help — just ask.",
+    "Not sure which form you need? Tell us your situation and we'll point you to the right paperwork.",
   services_more_foot_link: "Start your intake",
 
   // About page
   about_eyebrow: "About Us",
   about_h1_lead: "About",
   about_mission_eyebrow: "Our Mission",
-  about_mission_heading: "Making professional document preparation accessible.",
+  about_mission_heading: "Making eviction paperwork accessible for both sides.",
   about_mission_body:
-    "Our mission is to make professional document preparation accessible and affordable. We help individuals and families navigate complicated paperwork with confidence — preparing documents that are clean, organized, and ready for submission.",
+    "Our mission is to make California eviction document preparation accessible and affordable — for landlords who need an unlawful detainer done right and for tenants who've been served and have to respond on a deadline. We prepare paperwork that's clean, accurate, and ready for the court, at your direction.",
   about_team_eyebrow: "Our Team",
   about_team_heading: "The people behind the work.",
   about_why_eyebrow: "Why We Started",
   about_why_heading: "Built to serve our community.",
   about_why_body_lead: "",
   about_why_body_tail:
-    "was founded to give individuals and families access to professional document preparation services without the confusion and high cost of doing everything alone. We believe everyone deserves organized, accurate, and professionally prepared paperwork — regardless of their budget.",
+    "focuses on one thing: California eviction paperwork, done right, for landlords and tenants alike — without the confusion and high cost of hiring an attorney for document work you can file yourself. We believe everyone deserves accurate, professionally prepared paperwork, regardless of their budget or which side of an eviction they're on.",
   about_disclosure_title: "LDA Disclosure",
 
   // Branch fields — common option labels
@@ -267,23 +270,16 @@ const en = {
   opt_individual: "Individual",
   opt_married_couple: "Married couple",
 
-  // Step 3 — Divorce
-  div_q_type: "Is this a joint/uncontested divorce or is the other party contesting?",
-  div_q_children: "Do you and your spouse have minor children together?",
-  div_q_children_count: "How many children?",
-  div_q_children_ages: "Ages of children",
-  div_q_children_ages_placeholder: "e.g. 5, 8, 12",
-  div_q_property: "Do you own real property together (home, land)?",
-  div_q_assets:
-    "Do you have retirement accounts, pensions, or significant assets to divide?",
-  div_q_marriage_length: "Approximately how long were you married?",
-  div_q_marriage_placeholder: "Select length…",
-  div_q_filing_county: "What county will you be filing in?",
-  div_q_filing_county_placeholder: "Select county…",
-  div_q_filed_paperwork: "Have you already filed any paperwork with the court?",
-
   // Step 3 — Eviction
-  evi_q_party: "Your role (we prepare eviction paperwork for landlords)",
+  evi_q_party: "Which side are you on?",
+  evi_q_which_side_help:
+    "We prepare eviction paperwork for both landlords and tenants — at your direction.",
+  evi_q_landlord_label: "I'm a landlord",
+  evi_q_tenant_label: "I'm a tenant",
+  evi_q_served:
+    "Have you been served with the eviction lawsuit (Summons & Complaint)?",
+  evi_q_response_deadline: "Your response deadline or court date (if you know it)",
+  evi_q_tenant_notice: "What notice did you receive before the lawsuit?",
   evi_q_property_type: "Is this a residential or commercial property?",
   evi_q_reason: "What is the reason for the eviction?",
   evi_q_reason_placeholder: "Select reason…",
@@ -297,112 +293,12 @@ const en = {
   evi_q_rent: "Approximate monthly rent amount",
   evi_q_rent_placeholder: "Select range…",
 
-  // Step 3 — Living Trust
-  trust_q_type: "Is this trust for an individual or a couple?",
-  trust_q_minors:
-    "Do you have minor children or grandchildren you want to include as beneficiaries?",
-  trust_q_property: "Do you own real property (home, land, rental property)?",
-  trust_q_property_count: "How many properties?",
-  trust_q_assets:
-    "Do you have significant financial accounts or assets to include?",
-  trust_q_existing:
-    "Do you already have a will or existing estate planning documents?",
-  trust_q_successor: "Who would you like to name as your successor trustee?",
-
-  // Step 3 — POA
-  poa_q_types: "What type of Power of Attorney do you need?",
-  poa_q_agent: "Who will be the agent (the person given authority)?",
-  poa_q_reason_yn:
-    "Is there a specific reason or deadline for needing this document?",
-  poa_q_reason: "Please describe",
-  poa_q_reason_placeholder: 'e.g. "upcoming surgery", "traveling abroad"',
-  poa_q_notarize: "Do you need this document notarized?",
-
-  // Step 3 — DMV
-  dmv_q_forms: "What type of DMV form do you need help completing?",
-  dmv_q_appointment: "Do you have a DMV appointment scheduled?",
-  dmv_q_appointment_date: "What is the appointment date?",
-  dmv_q_details: "Additional details about what you need",
-  dmv_q_details_placeholder: "Optional",
-
-  // Step 3 — Tax
-  tax_q_types: "What type of tax document assistance do you need?",
-  tax_q_year: "What tax year(s) are involved?",
-  tax_q_year_placeholder: "Select year…",
-  tax_q_deadline: "Do you have a filing deadline?",
-  tax_q_deadline_date: "What is the deadline?",
-  tax_q_notes: "Additional notes",
-
-  // Step 3 — Other
-  other_q_description:
-    "Please describe what documents you need help preparing",
-  other_q_deadline: "Do you have a deadline or court date?",
-  other_q_deadline_date: "What is the date?",
-
-  // Step 3 — Wills & Health Care Directives
-  wills_q_for: "Who are the documents for?",
-  wills_q_documents: "Which documents do you need prepared?",
-  wills_q_property: "Do you own a home or other real estate?",
-  wills_q_minors: "Do you have children under 18?",
-  wills_q_existing: "Do you have an existing will or directive to update?",
-
-  // Step 3 — Probate
-  prob_q_relation: "What was your relationship to the person who passed away?",
-  prob_q_will: "Did they leave a will?",
-  prob_q_realestate: "Does the estate include real estate?",
-  prob_q_value: "Approximate value of the estate",
-  prob_q_county: "Which county did they live in?",
-  prob_q_deadline: "Do you have a court date or deadline?",
-  prob_q_deadline_date: "What is the date?",
-
-  // Step 3 — Name Change
-  name_q_for: "Who is the name change for?",
-  name_q_reason: "Reason for the name change (optional)",
-  name_q_county: "Which county will you file in?",
-  name_q_courtdate: "Has a court date already been scheduled?",
-  name_q_courtdate_date: "What is the date?",
-
-  // Step 3 — Small Claims
-  sc_q_role: "What best describes your situation?",
-  sc_q_amount: "How much is the claim for?",
-  sc_q_county: "Which county is (or will be) the case in?",
-  sc_q_hearing: "Is there a hearing date scheduled?",
-  sc_q_hearing_date: "What is the date?",
-  sc_q_desc: "Briefly, what is the dispute about? (optional)",
-
-  // Step 3 — Guardianship
-  guard_q_type: "What type of guardianship do you need documents for?",
-  guard_q_relation: "What is your relationship to the child?",
-  guard_q_county: "Which county will you file in?",
-  guard_q_courtdate: "Is there a court date scheduled, or is this urgent?",
-  guard_q_courtdate_date: "What is the date?",
-
-  // Step 3 — Deeds & Property Transfers
-  deed_q_type: "What type of deed do you need prepared?",
-  deed_q_reason: "What is the transfer for?",
-  deed_q_county: "Which county is the property in?",
-  deed_q_count: "How many properties are being transferred?",
-
-  // Step 3 — Generic
-  branch_no_service: "Please select a service on the previous step.",
-
   // Review summary labels
   rs_name: "Name",
   rs_phone: "Phone",
   rs_email: "Email",
   rs_preferred_contact: "Preferred contact",
   rs_best_time: "Best time",
-  rs_primary_service: "Primary service",
-  rs_additional_services: "Additional services",
-  rs_divorce_type: "Divorce type",
-  rs_minor_children: "Minor children",
-  rs_children_count: "Number of children",
-  rs_children_ages: "Ages of children",
-  rs_real_property: "Real property",
-  rs_significant_assets: "Significant assets",
-  rs_marriage_length: "Marriage length",
-  rs_filing_county: "Filing county",
-  rs_already_filed: "Already filed",
   rs_party: "Party",
   rs_property_type: "Property type",
   rs_eviction_reason: "Eviction reason",
@@ -412,41 +308,8 @@ const en = {
   rs_property_county: "Property county",
   rs_tenant_vacated: "Tenant vacated",
   rs_monthly_rent: "Monthly rent",
-  rs_deadline: "Deadline",
-  rs_trust_for: "Trust for",
-  rs_minor_beneficiaries: "Minor beneficiaries",
-  rs_owns_real_property: "Owns real property",
-  rs_property_count: "Number of properties",
-  rs_existing_estate_docs: "Existing estate docs",
-  rs_successor_trustee: "Successor trustee",
-  rs_poa_types: "POA types",
-  rs_poa_agent: "POA agent",
-  rs_poa_reason: "POA reason",
-  rs_notarize: "Notarize",
-  rs_dmv_forms: "DMV forms",
-  rs_dmv_appointment: "DMV appointment",
-  rs_dmv_details: "DMV details",
-  rs_tax_assistance: "Tax assistance",
-  rs_tax_year: "Tax year",
-  rs_tax_deadline: "Tax deadline",
-  rs_tax_notes: "Tax notes",
-  rs_description: "Description",
-  rs_wills_for: "Documents for",
-  rs_wills_documents: "Documents needed",
-  rs_existing_will: "Existing will/directive",
-  rs_probate_relation: "Relationship to decedent",
-  rs_probate_will: "Left a will",
-  rs_estate_value: "Estate value",
-  rs_name_change_for: "Name change for",
-  rs_name_change_reason: "Reason",
-  rs_court_date: "Court date",
-  rs_small_claims_role: "Situation",
-  rs_claim_amount: "Claim amount",
-  rs_hearing_date: "Hearing date",
-  rs_guardianship_type: "Guardianship type",
-  rs_guardianship_relation: "Relationship to child",
-  rs_deed_type: "Deed type",
-  rs_deed_reason: "Transfer reason",
+  rs_served: "Served with lawsuit",
+  rs_response_deadline: "Response deadline / court date",
   rs_your_county: "Your county",
   rs_heard_via: "Heard about us via",
   rs_referred_by: "Referred by",
@@ -472,6 +335,7 @@ const en = {
   err_contact_method: "Please choose how to reach you",
   err_best_time: "Please choose the best time",
   err_choose_service: "Please choose a service",
+  err_choose_party: "Please choose whether you're a landlord or a tenant",
   err_yes_no: "Please answer Yes or No",
   err_additional_services: "Select at least one additional service",
   err_one_form: "Select at least one form",
@@ -489,6 +353,8 @@ const es: Dict = {
   // Nav
   nav_home: "Inicio",
   nav_services: "Servicios",
+  nav_landlords: "Propietarios",
+  nav_tenants: "Inquilinos",
   nav_about: "Nosotros",
   nav_pricing: "Precios",
   nav_cta: "Comenzar Solicitud",
@@ -497,27 +363,28 @@ const es: Dict = {
   nav_menu_close: "Cerrar menú",
 
   // Hero
-  hero_label: "Asistente Legal Registrado · LDA #87 · Condado de Sonoma",
-  hero_headline_1: "Preparación Profesional",
-  hero_headline_2: "de Documentos en la que",
-  hero_headline_3: "Puede Confiar.",
+  hero_label:
+    "Trámites de Desalojo (Unlawful Detainer) · LDA #87 Registrado · Condado de Sonoma",
+  hero_headline_1: "Trámites de Desalojo",
+  hero_headline_2: "en California para",
+  hero_headline_3: "Propietarios e Inquilinos.",
   hero_subhead:
-    "California Legal Document Excellence, LLC ayuda a individuos y familias a preparar formularios judiciales, documentos y trámites administrativos — con precisión, según sus instrucciones y con rapidez, con la mayoría de los casos listos para la corte en tan solo 48 horas. Atendemos a clientes en todo California — en persona en el North Bay o de forma totalmente remota.",
+    "Ya sea que usted sea un propietario iniciando un desalojo o un inquilino que fue notificado y debe responder en un plazo, preparamos sus documentos de desalojo (unlawful detainer) de California con precisión y rapidez — listos para la corte en tan solo 48 horas, según sus instrucciones. Atendemos el North Bay en persona y todo California de forma remota.",
   hero_cta_primary: "Comenzar Solicitud",
   hero_cta_secondary: "Llamar",
   hero_trust_1: "LDA #87 Registrado y con Fianza",
-  hero_trust_2: "Empresa Local · Servimos Todo California",
+  hero_trust_2: "Propietarios e Inquilinos",
   hero_trust_3: "Consulta Gratuita",
   hero_trust_4: "Listos para la Corte en 48 Horas",
-  hero_trust_5: "Referencias a Abogados Disponibles",
+  hero_trust_5: "Servimos Todo California",
   remote_statewide:
     "Atendemos a clientes en todo California — en persona en el North Bay o de forma remota en cualquier parte del estado.",
 
   // Services preview
-  services_eyebrow: "Nuestros Servicios",
-  services_heading: "Cómo Podemos Ayudarle",
+  services_eyebrow: "A Quién Ayudamos",
+  services_heading: "Propietarios e Inquilinos",
   services_sub:
-    "Preparamos una amplia variedad de documentos judiciales y administrativos según sus instrucciones — limpios, pulidos y listos para su revisión.",
+    "Dos situaciones distintas, un solo enfoque: preparar correctamente sus trámites de desalojo en California. Elija el lado que le corresponde.",
   services_learn_more: "Más Información",
 
   // Process
@@ -559,9 +426,9 @@ const es: Dict = {
   faq_heading: "Preguntas Frecuentes",
 
   // CTA banner
-  cta_heading: "¿Listo para Preparar Sus Documentos?",
+  cta_heading: "¿Listo para Preparar Sus Trámites de Desalojo?",
   cta_sub:
-    "Comience con una consulta gratuita — tarifa fija, documentos listos para la corte y respuesta el mismo día. Sin compromiso.",
+    "Comience con una consulta gratuita — tarifa fija, documentos de desalojo listos para la corte y respuesta el mismo día. Propietarios e inquilinos bienvenidos. Sin compromiso.",
   cta_button: "Comenzar Solicitud",
 
   // Footer
@@ -598,7 +465,7 @@ const es: Dict = {
   intake_step_label: "Paso",
   intake_step_of: "de",
   intake_step_1: "Contacto",
-  intake_step_2: "Servicio",
+  intake_step_2: "Su Desalojo",
   intake_step_3: "Detalles",
   intake_step_4: "General",
   intake_step_5: "Confirmar",
@@ -693,9 +560,9 @@ const es: Dict = {
 
   // Services page
   services_page_eyebrow: "Lo Que Preparamos",
-  services_page_h1: "Servicios de Preparación de Documentos",
+  services_page_h1: "Preparación de Documentos de Desalojo",
   services_page_sub:
-    "Preparamos formularios judiciales, trámites administrativos y otros documentos según sus instrucciones. A continuación se presenta una lista completa de los tipos de documentos con los que trabajamos.",
+    "Nos enfocamos exclusivamente en trámites de desalojo (unlawful detainer) de California — para propietarios que presentan un caso y para inquilinos que responden a uno. Elija su lado abajo, o vea la lista completa de formularios que preparamos.",
   services_page_what_it_is: "Qué Es",
   services_page_documents: "Documentos Que Preparamos",
   services_page_who_for: "Para Quién Es",
@@ -703,12 +570,12 @@ const es: Dict = {
   services_page_note_body:
     "Preparamos documentos según sus instrucciones. No brindamos asesoramiento legal.",
   services_page_get_help: "Obtener Ayuda con",
-  services_more_eyebrow: "Gama Completa",
-  services_more_h2: "También Preparamos Documentos Para",
+  services_more_eyebrow: "Cada Formulario",
+  services_more_h2: "Formularios de Desalojo Que Preparamos",
   services_more_sub:
-    "Los Asistentes Legales de Documentos están capacitados en muchas áreas. Además de los servicios anteriores, preparamos una amplia variedad de documentos legales de California según sus instrucciones.",
+    "Desde el primer aviso hasta la respuesta final, estos son los documentos de desalojo (unlawful detainer) de California que preparamos según sus instrucciones — para ambos lados de un desalojo.",
   services_more_foot:
-    "¿No ve lo que necesita? Es probable que podamos ayudar: pregúntenos.",
+    "¿No está seguro de qué formulario necesita? Cuéntenos su situación y le indicaremos el trámite correcto.",
   services_more_foot_link: "Comience su solicitud",
 
   // About page
@@ -716,16 +583,16 @@ const es: Dict = {
   about_h1_lead: "Acerca de",
   about_mission_eyebrow: "Nuestra Misión",
   about_mission_heading:
-    "Hacer accesible la preparación profesional de documentos.",
+    "Hacer accesibles los trámites de desalojo para ambos lados.",
   about_mission_body:
-    "Nuestra misión es hacer que la preparación profesional de documentos sea accesible y asequible. Ayudamos a individuos y familias a navegar trámites complicados con confianza — preparando documentos limpios, organizados y listos para presentar.",
+    "Nuestra misión es hacer que la preparación de documentos de desalojo en California sea accesible y asequible — para propietarios que necesitan un unlawful detainer bien hecho y para inquilinos que fueron notificados y deben responder en un plazo. Preparamos trámites limpios, precisos y listos para la corte, según sus instrucciones.",
   about_team_eyebrow: "Nuestro Equipo",
   about_team_heading: "Las personas detrás del trabajo.",
   about_why_eyebrow: "Por Qué Empezamos",
   about_why_heading: "Construido para servir a nuestra comunidad.",
   about_why_body_lead: "",
   about_why_body_tail:
-    "fue fundada para dar a individuos y familias acceso a servicios profesionales de preparación de documentos sin la confusión y el alto costo de hacerlo todo solos. Creemos que todos merecen trámites organizados, precisos y profesionalmente preparados — sin importar su presupuesto.",
+    "se enfoca en una sola cosa: trámites de desalojo de California, bien hechos, tanto para propietarios como para inquilinos — sin la confusión y el alto costo de contratar a un abogado para trabajo de documentos que usted mismo puede presentar. Creemos que todos merecen trámites precisos y profesionalmente preparados, sin importar su presupuesto ni de qué lado del desalojo estén.",
   about_disclosure_title: "Divulgación de LDA",
 
   // Branch fields — common option labels
@@ -746,26 +613,17 @@ const es: Dict = {
   opt_individual: "Individual",
   opt_married_couple: "Pareja casada",
 
-  // Step 3 — Divorce
-  div_q_type:
-    "¿Es un divorcio conjunto/sin oposición o la otra parte está disputando?",
-  div_q_children: "¿Usted y su cónyuge tienen hijos menores en común?",
-  div_q_children_count: "¿Cuántos hijos?",
-  div_q_children_ages: "Edades de los hijos",
-  div_q_children_ages_placeholder: "ej. 5, 8, 12",
-  div_q_property: "¿Poseen bienes inmuebles juntos (casa, terreno)?",
-  div_q_assets:
-    "¿Tienen cuentas de jubilación, pensiones o bienes significativos para dividir?",
-  div_q_marriage_length:
-    "¿Aproximadamente cuánto tiempo estuvieron casados?",
-  div_q_marriage_placeholder: "Seleccione duración…",
-  div_q_filing_county: "¿En qué condado presentará?",
-  div_q_filing_county_placeholder: "Seleccione condado…",
-  div_q_filed_paperwork:
-    "¿Ya ha presentado algún documento ante el tribunal?",
-
   // Step 3 — Eviction
-  evi_q_party: "Su rol (preparamos trámites de desalojo para propietarios)",
+  evi_q_party: "¿De qué lado está usted?",
+  evi_q_which_side_help:
+    "Preparamos trámites de desalojo tanto para propietarios como para inquilinos — según sus instrucciones.",
+  evi_q_landlord_label: "Soy propietario",
+  evi_q_tenant_label: "Soy inquilino",
+  evi_q_served:
+    "¿Le han notificado la demanda de desalojo (Citación y Demanda)?",
+  evi_q_response_deadline:
+    "Su fecha límite de respuesta o fecha de corte (si la conoce)",
+  evi_q_tenant_notice: "¿Qué aviso recibió antes de la demanda?",
   evi_q_property_type: "¿Es una propiedad residencial o comercial?",
   evi_q_reason: "¿Cuál es la razón del desalojo?",
   evi_q_reason_placeholder: "Seleccione razón…",
@@ -780,117 +638,12 @@ const es: Dict = {
   evi_q_rent: "Monto aproximado de alquiler mensual",
   evi_q_rent_placeholder: "Seleccione rango…",
 
-  // Step 3 — Living Trust
-  trust_q_type: "¿Este fideicomiso es para un individuo o una pareja?",
-  trust_q_minors:
-    "¿Tiene hijos o nietos menores que desea incluir como beneficiarios?",
-  trust_q_property:
-    "¿Posee bienes inmuebles (casa, terreno, propiedad en alquiler)?",
-  trust_q_property_count: "¿Cuántas propiedades?",
-  trust_q_assets:
-    "¿Tiene cuentas financieras o bienes significativos para incluir?",
-  trust_q_existing:
-    "¿Ya tiene un testamento o documentos de planificación patrimonial existentes?",
-  trust_q_successor:
-    "¿A quién le gustaría nombrar como su fideicomisario sucesor?",
-
-  // Step 3 — POA
-  poa_q_types: "¿Qué tipo de Poder Notarial necesita?",
-  poa_q_agent: "¿Quién será el apoderado (la persona con autoridad)?",
-  poa_q_reason_yn:
-    "¿Hay una razón o fecha límite específica para necesitar este documento?",
-  poa_q_reason: "Por favor describa",
-  poa_q_reason_placeholder:
-    'ej. "cirugía próxima", "viaje al extranjero"',
-  poa_q_notarize: "¿Necesita que este documento sea notariado?",
-
-  // Step 3 — DMV
-  dmv_q_forms:
-    "¿Qué tipo de formulario del DMV necesita ayuda para completar?",
-  dmv_q_appointment: "¿Tiene una cita del DMV programada?",
-  dmv_q_appointment_date: "¿Cuál es la fecha de la cita?",
-  dmv_q_details: "Detalles adicionales sobre lo que necesita",
-  dmv_q_details_placeholder: "Opcional",
-
-  // Step 3 — Tax
-  tax_q_types:
-    "¿Qué tipo de asistencia con documentos de impuestos necesita?",
-  tax_q_year: "¿Qué año(s) fiscal(es) están involucrados?",
-  tax_q_year_placeholder: "Seleccione año…",
-  tax_q_deadline: "¿Tiene una fecha límite de presentación?",
-  tax_q_deadline_date: "¿Cuál es la fecha límite?",
-  tax_q_notes: "Notas adicionales",
-
-  // Step 3 — Other
-  other_q_description:
-    "Por favor describa qué documentos necesita ayuda para preparar",
-  other_q_deadline: "¿Tiene una fecha límite o fecha de tribunal?",
-  other_q_deadline_date: "¿Cuál es la fecha?",
-
-  // Step 3 — Wills & Health Care Directives
-  wills_q_for: "¿Para quién son los documentos?",
-  wills_q_documents: "¿Qué documentos necesita preparar?",
-  wills_q_property: "¿Es dueño de una casa u otra propiedad inmueble?",
-  wills_q_minors: "¿Tiene hijos menores de 18 años?",
-  wills_q_existing: "¿Tiene un testamento o directiva existente para actualizar?",
-
-  // Step 3 — Probate
-  prob_q_relation: "¿Cuál era su relación con la persona que falleció?",
-  prob_q_will: "¿Dejó un testamento?",
-  prob_q_realestate: "¿El patrimonio incluye bienes inmuebles?",
-  prob_q_value: "Valor aproximado del patrimonio",
-  prob_q_county: "¿En qué condado vivía?",
-  prob_q_deadline: "¿Tiene una fecha de audiencia o fecha límite?",
-  prob_q_deadline_date: "¿Cuál es la fecha?",
-
-  // Step 3 — Name Change
-  name_q_for: "¿Para quién es el cambio de nombre?",
-  name_q_reason: "Razón del cambio de nombre (opcional)",
-  name_q_county: "¿En qué condado presentará?",
-  name_q_courtdate: "¿Ya hay una fecha de audiencia programada?",
-  name_q_courtdate_date: "¿Cuál es la fecha?",
-
-  // Step 3 — Small Claims
-  sc_q_role: "¿Qué describe mejor su situación?",
-  sc_q_amount: "¿Por cuánto es el reclamo?",
-  sc_q_county: "¿En qué condado está (o estará) el caso?",
-  sc_q_hearing: "¿Hay una fecha de audiencia programada?",
-  sc_q_hearing_date: "¿Cuál es la fecha?",
-  sc_q_desc: "Brevemente, ¿de qué se trata la disputa? (opcional)",
-
-  // Step 3 — Guardianship
-  guard_q_type: "¿Para qué tipo de tutela necesita documentos?",
-  guard_q_relation: "¿Cuál es su relación con el menor?",
-  guard_q_county: "¿En qué condado presentará?",
-  guard_q_courtdate: "¿Hay una fecha de audiencia programada, o es urgente?",
-  guard_q_courtdate_date: "¿Cuál es la fecha?",
-
-  // Step 3 — Deeds & Property Transfers
-  deed_q_type: "¿Qué tipo de escritura necesita preparar?",
-  deed_q_reason: "¿Para qué es la transferencia?",
-  deed_q_county: "¿En qué condado está la propiedad?",
-  deed_q_count: "¿Cuántas propiedades se están transfiriendo?",
-
-  // Step 3 — Generic
-  branch_no_service: "Por favor seleccione un servicio en el paso anterior.",
-
   // Review summary labels
   rs_name: "Nombre",
   rs_phone: "Teléfono",
   rs_email: "Correo",
   rs_preferred_contact: "Contacto preferido",
   rs_best_time: "Mejor hora",
-  rs_primary_service: "Servicio principal",
-  rs_additional_services: "Servicios adicionales",
-  rs_divorce_type: "Tipo de divorcio",
-  rs_minor_children: "Hijos menores",
-  rs_children_count: "Número de hijos",
-  rs_children_ages: "Edades de los hijos",
-  rs_real_property: "Bienes inmuebles",
-  rs_significant_assets: "Bienes significativos",
-  rs_marriage_length: "Duración del matrimonio",
-  rs_filing_county: "Condado de presentación",
-  rs_already_filed: "Ya presentado",
   rs_party: "Parte",
   rs_property_type: "Tipo de propiedad",
   rs_eviction_reason: "Razón del desalojo",
@@ -900,41 +653,8 @@ const es: Dict = {
   rs_property_county: "Condado de la propiedad",
   rs_tenant_vacated: "Inquilino desocupó",
   rs_monthly_rent: "Alquiler mensual",
-  rs_deadline: "Fecha límite",
-  rs_trust_for: "Fideicomiso para",
-  rs_minor_beneficiaries: "Beneficiarios menores",
-  rs_owns_real_property: "Posee bienes inmuebles",
-  rs_property_count: "Número de propiedades",
-  rs_existing_estate_docs: "Documentos patrimoniales existentes",
-  rs_successor_trustee: "Fideicomisario sucesor",
-  rs_poa_types: "Tipos de Poder",
-  rs_poa_agent: "Apoderado",
-  rs_poa_reason: "Razón del Poder",
-  rs_notarize: "Notarizar",
-  rs_dmv_forms: "Formularios del DMV",
-  rs_dmv_appointment: "Cita del DMV",
-  rs_dmv_details: "Detalles del DMV",
-  rs_tax_assistance: "Asistencia de impuestos",
-  rs_tax_year: "Año fiscal",
-  rs_tax_deadline: "Fecha límite de impuestos",
-  rs_tax_notes: "Notas de impuestos",
-  rs_description: "Descripción",
-  rs_wills_for: "Documentos para",
-  rs_wills_documents: "Documentos necesarios",
-  rs_existing_will: "Testamento/directiva existente",
-  rs_probate_relation: "Relación con el difunto",
-  rs_probate_will: "Dejó testamento",
-  rs_estate_value: "Valor del patrimonio",
-  rs_name_change_for: "Cambio de nombre para",
-  rs_name_change_reason: "Razón",
-  rs_court_date: "Fecha de audiencia",
-  rs_small_claims_role: "Situación",
-  rs_claim_amount: "Cantidad del reclamo",
-  rs_hearing_date: "Fecha de audiencia",
-  rs_guardianship_type: "Tipo de tutela",
-  rs_guardianship_relation: "Relación con el menor",
-  rs_deed_type: "Tipo de escritura",
-  rs_deed_reason: "Razón de la transferencia",
+  rs_served: "Notificado con la demanda",
+  rs_response_deadline: "Fecha límite de respuesta / corte",
   rs_your_county: "Su condado",
   rs_heard_via: "Se enteró de nosotros vía",
   rs_referred_by: "Referido por",
@@ -960,6 +680,7 @@ const es: Dict = {
   err_contact_method: "Indique cómo prefiere que lo contactemos",
   err_best_time: "Indique el mejor horario",
   err_choose_service: "Seleccione un servicio",
+  err_choose_party: "Indique si usted es propietario o inquilino",
   err_yes_no: "Responda Sí o No",
   err_additional_services: "Seleccione al menos un servicio adicional",
   err_one_form: "Seleccione al menos un formulario",
@@ -1251,60 +972,3 @@ export const OPTION_LABELS: Record<string, { en: string; es: string }> = {
 export function optionLabel(value: string, lang: Language): string {
   return OPTION_LABELS[value]?.[lang] ?? value;
 }
-
-// Service names — values stay English (form schema enums), display labels
-// are translated.
-export const SERVICE_NAME_TRANSLATIONS: Record<string, { en: string; es: string }> = {
-  "Divorce & Family Law Documents": {
-    en: "Divorce & Family Law Documents",
-    es: "Divorcio y Documentos de Derecho Familiar",
-  },
-  "Eviction (Unlawful Detainer) Paperwork": {
-    en: "Eviction (Unlawful Detainer) Paperwork",
-    es: "Trámites de Desalojo (Unlawful Detainer)",
-  },
-  "Living Trust Documents": {
-    en: "Living Trust Documents",
-    es: "Documentos de Fideicomiso en Vida",
-  },
-  "Power of Attorney": {
-    en: "Power of Attorney",
-    es: "Poder Notarial",
-  },
-  "DMV Form Assistance": {
-    en: "DMV & Administrative Forms",
-    es: "Formularios del DMV y Administrativos",
-  },
-  "Tax Document Organization (Clerical)": {
-    en: "Tax Document Organization (Clerical)",
-    es: "Organización de Documentos de Impuestos (Clerical)",
-  },
-  "Wills & Health Care Directives": {
-    en: "Wills & Health Care Directives",
-    es: "Testamentos y Directivas de Atención Médica",
-  },
-  "Probate Documents": {
-    en: "Probate Documents",
-    es: "Documentos de Sucesión (Probate)",
-  },
-  "Legal Name Change": {
-    en: "Legal Name Change",
-    es: "Cambio de Nombre Legal",
-  },
-  "Small Claims Paperwork": {
-    en: "Small Claims Paperwork",
-    es: "Trámites de Reclamos Menores",
-  },
-  "Guardianship Documents": {
-    en: "Guardianship Documents",
-    es: "Documentos de Tutela",
-  },
-  "Deeds & Property Transfers": {
-    en: "Deeds & Property Transfers",
-    es: "Escrituras y Transferencias de Propiedad",
-  },
-  "Other / Not Sure": {
-    en: "Other / Not Sure",
-    es: "Otro / No estoy seguro",
-  },
-};

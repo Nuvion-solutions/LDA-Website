@@ -9,7 +9,7 @@ import { getServerLocale } from "@/lib/server-locale";
 export const metadata: Metadata = {
   title: "Service Areas — North Bay Counties",
   description:
-    "Registered LDA #87 preparing court & legal documents across the North Bay — Sonoma, Marin, Napa & Solano counties. Divorce, eviction, living trusts, probate & more.",
+    "California eviction (unlawful detainer) paperwork across the North Bay — Sonoma, Marin, Napa & Solano — for landlords and tenants, plus all of California. LDA #87.",
   alternates: {
     canonical: "/service-areas",
     languages: {
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Service Areas | California Legal Document Excellence",
     description:
-      "Court & legal document preparation across Sonoma, Marin, Napa & Solano counties. Registered LDA #87.",
+      "Eviction & unlawful detainer document preparation across Sonoma, Marin, Napa & Solano counties and all of California. Registered LDA #87.",
     url: "/service-areas",
     type: "website",
   },
@@ -42,13 +42,13 @@ export default async function ServiceAreasPage() {
           </p>
           <h1 className="font-serif text-4xl md:text-6xl leading-tight max-w-3xl">
             {es
-              ? "Sirviendo el North Bay de California"
-              : "Serving California's North Bay"}
+              ? "Ayuda con Desalojos en el North Bay de California"
+              : "Eviction Help Across California's North Bay"}
           </h1>
           <p className="mt-6 text-[var(--color-body-light)] text-base md:text-lg max-w-2xl leading-relaxed">
             {es
-              ? "Como Asistente Legal Registrado (LDA #87) con base en el Condado de Sonoma, preparamos documentos judiciales y legales para familias y propietarios en todo el North Bay — y ofrecemos servicio remoto en toda California."
-              : "As a Registered Legal Document Assistant (LDA #87) based in Sonoma County, we prepare court and legal documents for families and property owners across the North Bay — and offer remote service throughout California."}
+              ? "Como Asistente Legal Registrado (LDA #87) con base en el Condado de Sonoma, preparamos trámites de desalojo (unlawful detainer) para propietarios e inquilinos en todo el North Bay — y ofrecemos servicio remoto en toda California."
+              : "As a Registered Legal Document Assistant (LDA #87) based in Sonoma County, we prepare eviction (unlawful detainer) paperwork for both landlords and tenants across the North Bay — and offer remote service throughout California."}
           </p>
           <p className="mt-6 text-xs text-[var(--color-muted-light)] max-w-2xl">
             {dict.short_disclaimer}

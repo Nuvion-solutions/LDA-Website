@@ -11,59 +11,19 @@ export type UrgencyTag =
 
 type UrgencyInput = {
   primaryService?: string;
-  dmvHasAppointment?: string;
-  dmvAppointmentDate?: string;
-  taxHasDeadline?: string;
-  taxDeadlineDate?: string;
-  otherHasDeadline?: string;
-  otherDeadlineDate?: string;
-  probateHasDeadline?: string;
-  probateDeadlineDate?: string;
-  nameChangeHasCourtDate?: string;
-  nameChangeCourtDate?: string;
-  smallClaimsHasHearing?: string;
-  smallClaimsHearingDate?: string;
-  guardianshipHasCourtDate?: string;
-  guardianshipCourtDate?: string;
+  // Tenant eviction response has a hard court deadline (10 court days after
+  // service under CA AB 2347) — the main urgency driver on an eviction-only
+  // site. Landlords aren't on the same statutory response clock.
+  evictionResponseDeadline?: string;
 };
 
 /**
- * Returns the relevant deadline date (ISO yyyy-mm-dd) for the selected
- * primary service, or null if the client did not indicate one.
+ * Returns the relevant deadline date (ISO yyyy-mm-dd), or null if the client
+ * did not indicate one. On the eviction-only site this is the tenant's court
+ * response deadline.
  */
 export function getDeadlineDate(data: UrgencyInput): string | null {
-  switch (data.primaryService) {
-    case "DMV Form Assistance":
-      return data.dmvHasAppointment === "Yes"
-        ? data.dmvAppointmentDate || null
-        : null;
-    case "Tax Document Organization (Clerical)":
-      return data.taxHasDeadline === "Yes"
-        ? data.taxDeadlineDate || null
-        : null;
-    case "Probate Documents":
-      return data.probateHasDeadline === "Yes"
-        ? data.probateDeadlineDate || null
-        : null;
-    case "Legal Name Change":
-      return data.nameChangeHasCourtDate === "Yes"
-        ? data.nameChangeCourtDate || null
-        : null;
-    case "Small Claims Paperwork":
-      return data.smallClaimsHasHearing === "Yes"
-        ? data.smallClaimsHearingDate || null
-        : null;
-    case "Guardianship Documents":
-      return data.guardianshipHasCourtDate === "Yes"
-        ? data.guardianshipCourtDate || null
-        : null;
-    case "Other / Not Sure":
-      return data.otherHasDeadline === "Yes"
-        ? data.otherDeadlineDate || null
-        : null;
-    default:
-      return null;
-  }
+  return data.evictionResponseDeadline || null;
 }
 
 export function daysUntil(dateStr: string | null): number | null {

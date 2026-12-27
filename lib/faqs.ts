@@ -28,12 +28,20 @@ export const FAQS: FaqEntry[] = [
       "No. No podemos elegir formularios, dar estrategia legal ni asesorarle sobre sus derechos legales. Usted nos indica qué documentos desea preparar.",
   },
   {
-    question: "What documents do you help prepare?",
+    question: "What eviction documents do you prepare?",
     answer:
-      "We assist with divorce and family law forms, eviction (unlawful detainer) paperwork, living trusts, wills and health care directives, probate documents, legal name changes, small claims paperwork, guardianship petitions, deeds and property transfers, power of attorney forms, DMV form assistance, and tax document organization (clerical).",
-    questionEs: "¿Qué documentos ayudan a preparar?",
+      "We focus exclusively on California eviction (unlawful detainer) paperwork. For landlords: 3-day and 30/60-day notices, the UD-100 complaint and UD-105 summons, proof of service, requests for default, and the writ of possession. For tenants who've been served: the Answer (UD-105), a Request to Waive Court Fees (FW-001), and related response forms. We prepare every form at your direction.",
+    questionEs: "¿Qué documentos de desalojo preparan?",
     answerEs:
-      "Ayudamos con formularios de divorcio y derecho familiar, trámites de desalojo (unlawful detainer), fideicomisos en vida, testamentos y directivas de atención médica, documentos de sucesión, cambios de nombre legal, trámites de reclamos menores, peticiones de tutela, escrituras y transferencias de propiedad, formularios de poder notarial, asistencia con formularios del DMV y organización de documentos de impuestos (clerical).",
+      "Nos enfocamos exclusivamente en trámites de desalojo (unlawful detainer) en California. Para propietarios: avisos de 3 días y de 30/60 días, la demanda UD-100 y la citación UD-105, prueba de notificación, solicitudes de fallo en rebeldía y la orden de posesión. Para inquilinos que han sido notificados: la Respuesta (UD-105), una Solicitud de Exención de Tarifas Judiciales (FW-001) y formularios relacionados. Preparamos cada formulario según sus instrucciones.",
+  },
+  {
+    question: "Do you help both landlords and tenants?",
+    answer:
+      "Yes. We prepare eviction paperwork for landlords bringing an unlawful detainer and for tenants who have been served and need to respond on time. We prepare documents at each client's direction — we are not attorneys and do not give legal advice or represent either side in court.",
+    questionEs: "¿Ayudan tanto a propietarios como a inquilinos?",
+    answerEs:
+      "Sí. Preparamos trámites de desalojo para propietarios que presentan un unlawful detainer y para inquilinos que han sido notificados y necesitan responder a tiempo. Preparamos los documentos según las instrucciones de cada cliente — no somos abogados y no damos asesoría legal ni representamos a ninguna de las partes en el tribunal.",
   },
   {
     question: "Do you submit the documents for me?",

@@ -40,7 +40,7 @@ type IntakeBody = {
   divorceFilingCounty?: string;
   divorceFiledPaperwork?: string;
 
-  // Step 3 — Eviction
+  // Step 3 — Eviction (both landlord and tenant sides)
   evictionParty?: string;
   evictionPropertyType?: string;
   evictionReason?: string;
@@ -50,6 +50,10 @@ type IntakeBody = {
   evictionCounty?: string;
   evictionTenantVacated?: string;
   evictionRent?: string;
+  // Tenant-side fields
+  evictionServed?: string;
+  evictionResponseDeadline?: string;
+  evictionTenantNoticeType?: string;
 
   // Step 3 — Living Trust
   trustType?: string;
@@ -200,7 +204,7 @@ function buildSections(data: IntakeBody): Section[] {
         { label: "Marriage length", value: data.divorceMarriageLength },
         { label: "Filing county", value: data.divorceFilingCounty },
         { label: "Already filed paperwork", value: data.divorceFiledPaperwork },
-        // Eviction
+        // Eviction — landlord side
         { label: "Role", value: data.evictionParty },
         { label: "Property type", value: data.evictionPropertyType },
         { label: "Reason", value: data.evictionReason },
@@ -210,6 +214,10 @@ function buildSections(data: IntakeBody): Section[] {
         { label: "County", value: data.evictionCounty },
         { label: "Tenant vacated", value: data.evictionTenantVacated },
         { label: "Monthly rent", value: data.evictionRent },
+        // Eviction — tenant side
+        { label: "Served with lawsuit", value: data.evictionServed },
+        { label: "Response deadline / court date", value: data.evictionResponseDeadline },
+        { label: "Notice received", value: data.evictionTenantNoticeType },
         // Living Trust
         { label: "Trust type", value: data.trustType },
         { label: "Has minor children", value: data.trustHasMinors },

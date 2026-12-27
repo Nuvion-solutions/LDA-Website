@@ -41,6 +41,7 @@ const OPENING_HOURS = [
 ];
 
 const SERVICE_AREA = [
+  "California",
   "Sonoma County, California",
   "Napa County, California",
   "Marin County, California",
@@ -58,7 +59,7 @@ export function StructuredData() {
     name: BUSINESS.name,
     alternateName: "California Legal Document Excellence",
     description:
-      "Registered Legal Document Assistant (LDA #87, Sonoma County) providing professional document preparation services for divorce, eviction, living trusts, wills and health care directives, probate, legal name changes, small claims, guardianship, deeds and property transfers, power of attorney, DMV forms, and tax document organization. Not a law firm; we do not provide legal advice or representation.",
+      "Registered Legal Document Assistant (LDA #87, Sonoma County) providing professional eviction and unlawful detainer document preparation for both landlords and tenants across California — 3-day notices, UD-100 complaints, UD-105 summons and answers, fee waivers, proofs of service, and related response forms. Not a law firm; we do not provide legal advice or representation.",
     url: SITE_URL,
     // The auto-generated brand images double as the org logo/image so Google's
     // Knowledge Panel and local results have something to render.
@@ -83,9 +84,9 @@ export function StructuredData() {
     priceRange: "$$",
     paymentAccepted: ["Credit Card", "Debit Card", "Zelle", "Venmo"],
     currenciesAccepted: "USD",
-    // Entity signal of everything we prepare — the featured services plus the
-    // broader breadth listed on the services page, so Google understands the
-    // full range (name changes, probate, small claims, deeds, etc.).
+    // Entity signal of everything we prepare — the two eviction services plus
+    // the specific landlord/tenant unlawful-detainer forms listed on the
+    // services page (3-day notices, UD-100, UD-105, fee waivers, etc.).
     knowsAbout: [
       ...SERVICES.map((s) => s.title),
       ...ADDITIONAL_SERVICE_CATEGORIES.flatMap((c) => c.items),

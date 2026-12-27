@@ -5,17 +5,17 @@ import type { Metadata } from "next";
 export { default } from "../page";
 
 export const metadata: Metadata = {
-  title: "Asistente de Documentos Legales en el Condado de Sonoma",
+  title: "Trámites de Desalojo en California — Propietarios e Inquilinos",
   description:
-    "Asistente Legal Registrado (LDA #87) en el Condado de Sonoma, sirviendo el North Bay. Divorcio, desalojo, fideicomisos en vida, testamentos, sucesión, poder notarial y más. Llame al (707) 318-7031.",
+    "Preparación de documentos de desalojo (unlawful detainer) en California para propietarios e inquilinos. LDA #87, Condado de Sonoma. Llame al (707) 318-7031.",
   alternates: {
     canonical: "/es",
     languages: { en: "/", es: "/es", "x-default": "/" },
   },
   openGraph: {
-    title: "California Legal Document Excellence | Documentos Legales",
+    title: "Trámites de Desalojo en California | Propietarios e Inquilinos",
     description:
-      "Asistente Legal Registrado (LDA #87) en el Condado de Sonoma. Divorcio, desalojo, fideicomisos, testamentos y más. Consulta gratuita.",
+      "Preparación de documentos de desalojo para propietarios e inquilinos en California. LDA #87, Condado de Sonoma. Consulta gratuita.",
     url: "/es",
     type: "website",
     locale: "es_US",

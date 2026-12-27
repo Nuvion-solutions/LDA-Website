@@ -51,6 +51,20 @@ const nextConfig: NextConfig = {
         destination: "/es/services",
         permanent: true,
       },
+      // The old single eviction slug was split into landlord/tenant pages.
+      // Existing Google Ads landing URLs + sitelinks + any indexed links point
+      // at the old slug, so send it to the landlord eviction page (the old
+      // page was landlord-framed).
+      {
+        source: "/services/eviction-paperwork",
+        destination: "/services/landlord-eviction",
+        permanent: true,
+      },
+      {
+        source: "/es/services/eviction-paperwork",
+        destination: "/es/services/landlord-eviction",
+        permanent: true,
+      },
       // Pricing is temporarily hidden while the flat-fee numbers are being
       // revisited (permanent:false = 307, so search engines don't cache it).
       // To restore: delete these two entries + re-add the Pricing nav/footer
